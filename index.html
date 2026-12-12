@@ -5,11 +5,11 @@
 @page{size:A4;margin:13mm}
 @media print{body{background:white;color:#10243e;font-size:10pt;line-height:1.28}main{padding:0}section{break-before:page;margin:0}section:first-child{break-before:auto}header,.grid article,.row.best{background:#e8f4fa}header{padding:14px}h1{font-size:27pt}h2{font-size:19pt}h3{font-size:12pt;margin:13px 0 5px}a,b,strong,em,h3,small,.tag,th,.row small{color:#075772}p,.muted,.row .muted{color:#273f54}.row .muted{font-size:9pt}.row{padding:6px 3px;border-color:#cddce3;break-inside:avoid}.row small{font-size:8pt}td,th{padding:6px 4px;border-color:#cddce3}nav,.panel,.screen{display:none}.print{display:block}.bar{height:3px}.scroll{overflow:visible}*{print-color-adjust:exact}a{text-decoration:none}}
 </style>
-<main><section><header><span class="tag">WOW FOREVER　/　АЛЬЯНС　/　60 УР.　·　12.12.2026</span><h1>Фростмаг первой линии</h1><p>17/0/34　 ·　40 × 40　 ·　10–15 магов в рейде</p><b>Две сборки на общей базе Premier Silk 6/6 с поясом и наручами R8</b></header>
+<main><section><header><span class="tag">WOW FOREVER　/　СМЕШАННЫЙ СПИСОК　/　60 УР.　·　12.12.2026</span><h1>Фростмаг первой линии</h1><p>17/0/34　 ·　40 × 40　 ·　10–15 магов в рейде</p><b>Две сборки на общей базе Premier Silk 6/6 с поясом и наручами R8</b><p>Внимание для Орды. Знак мага ордынский, но в остальных слотах есть вещи Альянса. <a href="https://github.com/mainkairo/frost40#horde">Список замен для Орды</a></p></header>
 <nav><a href="Frost40.pdf">Открыть PDF</a><a href="Frost40.json" download>Скачать JSON</a><a href="#calc">Подбор</a><a href="#core">Сет и плащи</a><a href="#j">Бижутерия</a><a href="#w">Оружие</a><button onclick="print()">Печать справочника</button></nav>
 <div class="grid"><article><small>01　/　ПОСОХ</small><h3>Ректор для первого захода</h3><p>+450 HP и 90 SP до чар. Пока не выпал, бери Crackling Staff за почтение AV. Для крита есть Ironbark Staff за превознесение AB.</p></article><article><small>02　/　МЕЧ ИЛИ КИНЖАЛ</small><h3>Sageblade + Faintly Glowing Orb</h3><p>+405 HP и 1% меткости. Для смешанного АоЕ смени сферу на Therazane’s Touch. Из кинжалов под крит бери Sageclaw.</p></article></div>
 <h3>Общая база для сравнения</h3>
-<p>Шесть синих вещей Premier Silk, наручи и пояс R8. Шея Новолуния, Chromatic Cloak, кольца Маурисио и Вальтхалака, знак Альянса мага, Briarwood Reed, жезл Лютого холода. Выбор для первой линии до R14.</p>
+<p>Шесть синих вещей Premier Silk, наручи и пояс R8. Шея Новолуния, Chromatic Cloak, кольца Маурисио и Вальтхалака, знак Орды мага, Briarwood Reed, жезл Лютого холода. Выбор для первой линии до R14.</p>
 <div class="scroll"><table><thead><tr><th>Вариант оружия</th><th>+HP</th><th>Лёд SP</th><th>АЕ SP</th><th>Крит</th><th>Метк.</th></tr></thead><tbody id="results"></tbody></table></div>
 <p><b>В таблице показан вклад всей экипировки.</b> HP = выносливость × 15 сверх первых 20. Крит заклинаний и меткость указаны в процентных пунктах только с вещей. SP — бонус школы, прямой пересчёт в урон заклинания невозможен без его коэффициента.</p>
 <p>Учтены бонусы сета и чары на оружии. Базовые статы, вклад интеллекта в крит, таланты, бафы, другие чары, щиты и проки исключены. Для Reed взято 15 SP вне болот. Доступность рецептов и предметов на конкретном мире проверяйте у продавца или в игре.</p>
@@ -29,10 +29,10 @@
 <p>Источники по предметам доступны по их названиям. Дополнительно <span id="sources"></span>. Срез справочников, без проверки на игровом сервере. Подбор для рейда до R14, без обязательных больших PvE-рейдов.</p></section></main>
 <script>
 const data={
-  "version": "1.0",
+  "version": "1.0.1",
   "as_of": "2026-12-12",
   "game": "WoW Forever",
-  "faction": "Alliance",
+  "faction": "Mixed",
   "level": 60,
   "talents": "17/0/34",
   "scope_ru": "Рекомендации для первой линии 40×40. Таланты, бафы, проки и базовые статы исключены. Только перечисленные характеристики. Ноль по умолчанию для отсутствующих полей stats. Крит и меткость в процентных пунктах. Указан бонус от предметов, а не итоговый урон или HP персонажа.",
@@ -452,16 +452,16 @@ const data={
     },
     {
       "slot": "trinket",
-      "id": 18859,
-      "name": "Insignia of the Alliance",
-      "obtain_ru": "Штормград · PvP, версия мага",
+      "id": 18850,
+      "name": "Insignia of the Horde",
+      "obtain_ru": "Оргриммар · PvP, версия мага",
       "stats": {
         "stamina": 0,
         "intellect": 0,
         "universal_sp": 0
       },
       "note_ru": "Страх, превращение, замедление · КД 5 мин",
-      "url": "https://www.wowhead.com/forever/item=18859"
+      "url": "https://www.wowhead.com/forever/item=18850"
     },
     {
       "slot": "trinket",
@@ -884,7 +884,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         13937
@@ -920,7 +920,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         20069
@@ -956,7 +956,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         19102
@@ -992,7 +992,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         944
@@ -1030,7 +1030,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         22383,
@@ -1067,7 +1067,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         22383,
@@ -1104,7 +1104,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         22383,
@@ -1141,7 +1141,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         20070,
@@ -1178,7 +1178,7 @@ const data={
         18509,
         22433,
         22339,
-        18859,
+        18850,
         12930,
         19108,
         13964,
@@ -1215,7 +1215,7 @@ const data={
     18509,
     22433,
     22339,
-    18859,
+    18850,
     12930,
     19108
   ],
@@ -2394,7 +2394,7 @@ $('sources').innerHTML=data.sources.map((v,i)=>'<a href="'+v+'">'+['стоимо
 $('results').innerHTML=data.presets.map(({title_ru,totals:t})=>'<tr><td>'+title_ru+'</td><td>+'+t.hp_from_gear+'<div class="bar" style="width:'+t.hp_from_gear/42+'%"></div></td><td>'+t.frost_sp+'</td><td>'+t.arcane_sp+'</td><td>'+t.spell_crit_pct+'%</td><td>'+t.hit_pct+'%</td></tr>').join('')
 let pick,mode,exported;
 const slots={staff:'Посох',main:'Правая рука',off:'Левая рука',neck:'Шея',back:'Плащ',ring1:'Кольцо 1',ring2:'Кольцо 2',trinket1:'Аксессуар 1',trinket2:'Аксессуар 2',wand:'Жезл',wrist:'Наручи',waist:'Пояс'};
-function init(){pick={staff:13937,main:22383,off:279912,neck:19426,back:18509,ring1:22433,ring2:22339,trinket1:18859,trinket2:12930,wand:19108,wrist:272747,waist:272748};$('en').checked=true;$('wet').checked=false;draw(2)}
+function init(){pick={staff:13937,main:22383,off:279912,neck:19426,back:18509,ring1:22433,ring2:22339,trinket1:18850,trinket2:12930,wand:19108,wrist:272747,waist:272748};$('en').checked=true;$('wet').checked=false;draw(2)}
 function draw(m){mode=m;$('two').className=m==2?'on':'';$('one').className=m==1?'on':''
 let keys=Object.keys(slots).filter(k=>m==2?!['main','off'].includes(k):k!='staff')
 $('fields').innerHTML=keys.map(k=>'<label>'+slots[k]+'<select id="'+k+'">'+all(k.replace(/[12]/g,'')).map(x=>'<option value="'+x.id+'" '+(pick[k]==x.id?'selected':'')+'>'+x.name+'</option>').join('')+'</select></label>').join('')
