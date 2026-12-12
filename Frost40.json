@@ -1,16 +1,16 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "as_of": "2026-12-12",
   "game": "WoW Forever",
-  "faction": "Mixed",
+  "faction": "Horde",
   "level": 60,
   "talents": "17/0/34",
   "scope_ru": "Рекомендации для первой линии 40×40. Таланты, бафы, проки и базовые статы исключены. Только перечисленные характеристики. Ноль по умолчанию для отсутствующих полей stats. Крит и меткость в процентных пунктах. Указан бонус от предметов, а не итоговый урон или HP персонажа.",
   "items": [
     {
       "slot": "head",
-      "id": 272725,
-      "name": "Premier Silk Crown",
+      "id": 272457,
+      "name": "Premier Magus Hood",
       "obtain_ru": "Голова · 9 000 + 15 AV",
       "stats": {
         "stamina": 25,
@@ -19,12 +19,12 @@
         "spell_crit_pct": 0.5
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272725"
+      "url": "https://www.wowhead.com/forever/item=272457"
     },
     {
       "slot": "shoulder",
-      "id": 272724,
-      "name": "Premier Silk Spaulders",
+      "id": 272680,
+      "name": "Premier Magus Mantle",
       "obtain_ru": "Плечи · 6 350 + 10 AB",
       "stats": {
         "stamina": 20,
@@ -32,12 +32,12 @@
         "universal_sp": 7
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272724"
+      "url": "https://www.wowhead.com/forever/item=272680"
     },
     {
       "slot": "chest",
-      "id": 272722,
-      "name": "Premier Silk Raiment",
+      "id": 272459,
+      "name": "Premier Magus Robes",
       "obtain_ru": "Грудь · 9 350 + 15 AB",
       "stats": {
         "stamina": 25,
@@ -46,12 +46,12 @@
         "spell_crit_pct": 0.5
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272722"
+      "url": "https://www.wowhead.com/forever/item=272459"
     },
     {
       "slot": "hands",
-      "id": 272703,
-      "name": "Premier Silk Gloves",
+      "id": 272455,
+      "name": "Premier Magus Gloves",
       "obtain_ru": "Кисти · 7 500 + 10 WSG",
       "stats": {
         "stamina": 19,
@@ -59,12 +59,12 @@
         "universal_sp": 12
       },
       "note_ru": "Щит маны поглощает на 285 больше",
-      "url": "https://www.wowhead.com/forever/item=272703"
+      "url": "https://www.wowhead.com/forever/item=272455"
     },
     {
       "slot": "legs",
-      "id": 272723,
-      "name": "Premier Silk Leggings",
+      "id": 272458,
+      "name": "Premier Magus Pants",
       "obtain_ru": "Ноги · 9 000 + 15 WSG",
       "stats": {
         "stamina": 26,
@@ -72,12 +72,12 @@
         "universal_sp": 14
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272723"
+      "url": "https://www.wowhead.com/forever/item=272458"
     },
     {
       "slot": "feet",
-      "id": 272701,
-      "name": "Premier Silk Boots",
+      "id": 272453,
+      "name": "Premier Magus Footwraps",
       "obtain_ru": "Ступни · 7 500 + 10 DI",
       "stats": {
         "stamina": 19,
@@ -85,12 +85,12 @@
         "universal_sp": 9
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272701"
+      "url": "https://www.wowhead.com/forever/item=272453"
     },
     {
       "slot": "wrist",
-      "id": 272702,
-      "name": "Premier Silk Cuffs",
+      "id": 272454,
+      "name": "Premier Magus Cuffs",
       "obtain_ru": "Наручи · 4 500 + 10 WSG",
       "stats": {
         "stamina": 15,
@@ -98,12 +98,12 @@
         "universal_sp": 7
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272702"
+      "url": "https://www.wowhead.com/forever/item=272454"
     },
     {
       "slot": "waist",
-      "id": 272700,
-      "name": "Premier Silk Sash",
+      "id": 272456,
+      "name": "Premier Magus Belt",
       "obtain_ru": "Пояс · 6 000 + 10 AB",
       "stats": {
         "stamina": 20,
@@ -111,12 +111,12 @@
         "universal_sp": 8
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272700"
+      "url": "https://www.wowhead.com/forever/item=272456"
     },
     {
       "slot": "wrist",
-      "id": 272747,
-      "name": "Premier Knight-Captain's Silk Bracers",
+      "id": 272503,
+      "name": "Premier Legionnaire's Magus Cuffs",
       "obtain_ru": "R8 · синие наручи + печать за 1 200",
       "stats": {
         "stamina": 20,
@@ -124,12 +124,12 @@
         "universal_sp": 12
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272747"
+      "url": "https://www.wowhead.com/forever/item=272503"
     },
     {
       "slot": "waist",
-      "id": 272748,
-      "name": "Premier Knight-Captain's Silk Sash",
+      "id": 272502,
+      "name": "Premier Legionnaire's Magus Sash",
       "obtain_ru": "R8 · синий пояс + печать за 1 500",
       "stats": {
         "stamina": 26,
@@ -137,7 +137,7 @@
         "universal_sp": 14
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272748"
+      "url": "https://www.wowhead.com/forever/item=272502"
     },
     {
       "slot": "neck",
@@ -169,8 +169,8 @@
     },
     {
       "slot": "neck",
-      "id": 19098,
-      "name": "Stormpike Sage's Pendant",
+      "id": 19096,
+      "name": "Frostwolf Advisor's Pendant",
       "obtain_ru": "AV · уважение",
       "stats": {
         "stamina": 10,
@@ -179,7 +179,7 @@
         "mp5": 4.0
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=19098"
+      "url": "https://www.wowhead.com/forever/item=19096"
     },
     {
       "slot": "neck",
@@ -227,8 +227,8 @@
     },
     {
       "slot": "back",
-      "id": 19086,
-      "name": "Stormpike Sage's Cloak",
+      "id": 19085,
+      "name": "Frostwolf Advisor's Cloak",
       "obtain_ru": "AV · уважение",
       "stats": {
         "stamina": 11,
@@ -237,7 +237,7 @@
         "frost_res": 5.0
       },
       "note_ru": "Стабильный урон и защита от льда",
-      "url": "https://www.wowhead.com/forever/item=19086"
+      "url": "https://www.wowhead.com/forever/item=19085"
     },
     {
       "slot": "back",
@@ -297,7 +297,7 @@
       "slot": "back",
       "id": 272578,
       "name": "Premier Sergeant's Cloak",
-      "obtain_ru": "PvP · R3",
+      "obtain_ru": "Оргриммар · PvP, R3",
       "stats": {
         "stamina": 8,
         "intellect": 8,
@@ -351,8 +351,8 @@
     },
     {
       "slot": "ring",
-      "id": 19522,
-      "name": "Lorekeeper's Ring",
+      "id": 19518,
+      "name": "Advisor's Ring",
       "obtain_ru": "WSG · уважение, версия для 58 ур.",
       "stats": {
         "stamina": 8,
@@ -361,7 +361,7 @@
         "mp5": 4.0
       },
       "note_ru": "Второе при достаточной меткости",
-      "url": "https://www.wowhead.com/forever/item=19522"
+      "url": "https://www.wowhead.com/forever/item=19518"
     },
     {
       "slot": "ring",
@@ -379,9 +379,9 @@
     },
     {
       "slot": "ring",
-      "id": 12543,
-      "name": "Songstone of Ironforge",
-      "obtain_ru": "BRD · The Princess’s Surprise",
+      "id": 12545,
+      "name": "Eye of Orgrimmar",
+      "obtain_ru": "BRD · The Royal Rescue",
       "stats": {
         "stamina": 0,
         "intellect": 7,
@@ -389,7 +389,9 @@
         "penetration": 2.0
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=12543"
+      "url": "https://www.wowhead.com/forever/item=12545",
+      "quest_id": 4003,
+      "quest_url": "https://www.wowhead.com/forever/quest=4003"
     },
     {
       "slot": "ring",
@@ -424,7 +426,7 @@
       "slot": "trinket",
       "id": 18850,
       "name": "Insignia of the Horde",
-      "obtain_ru": "Оргриммар · PvP, версия мага",
+      "obtain_ru": "Оргриммар · сержант Ба’ша",
       "stats": {
         "stamina": 0,
         "intellect": 0,
@@ -450,7 +452,7 @@
       "slot": "trinket",
       "id": 13968,
       "name": "Eye of the Beast",
-      "obtain_ru": "UBRS · General Drakkisath's Demise",
+      "obtain_ru": "UBRS · For The Horde!",
       "stats": {
         "stamina": 0,
         "intellect": 0,
@@ -458,13 +460,15 @@
         "spell_crit_pct": 1.0
       },
       "note_ru": "Крит заклинаний",
-      "url": "https://www.wowhead.com/forever/item=13968"
+      "url": "https://www.wowhead.com/forever/item=13968",
+      "quest_id": 4974,
+      "quest_url": "https://www.wowhead.com/forever/quest=4974"
     },
     {
       "slot": "wand",
       "id": 19108,
       "name": "Wand of Biting Cold",
-      "obtain_ru": "AV · Hero of the Stormpike",
+      "obtain_ru": "AV · Hero of the Frostwolf",
       "stats": {
         "stamina": 0,
         "intellect": 0,
@@ -472,7 +476,9 @@
         "frost_only": 16.0
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=19108"
+      "url": "https://www.wowhead.com/forever/item=19108",
+      "quest_id": 8272,
+      "quest_url": "https://www.wowhead.com/forever/quest=8272"
     },
     {
       "slot": "wand",
@@ -503,7 +509,7 @@
     },
     {
       "slot": "staff",
-      "id": 20069,
+      "id": 20220,
       "name": "Ironbark Staff",
       "obtain_ru": "AB · превознесение",
       "stats": {
@@ -512,21 +518,21 @@
         "universal_sp": 88,
         "spell_crit_pct": 2.0
       },
-      "note_ru": "Броня +120",
-      "url": "https://www.wowhead.com/forever/item=20069"
+      "note_ru": "Осквернители · броня +120",
+      "url": "https://www.wowhead.com/forever/item=20220"
     },
     {
       "slot": "staff",
-      "id": 19102,
-      "name": "Crackling Staff",
+      "id": 19101,
+      "name": "Whiteout Staff",
       "obtain_ru": "AV · почтение",
       "stats": {
         "stamina": 25,
         "intellect": 25,
         "universal_sp": 74
       },
-      "note_ru": "Покупка без случайного дропа",
-      "url": "https://www.wowhead.com/forever/item=19102"
+      "note_ru": "Клан Северного Волка",
+      "url": "https://www.wowhead.com/forever/item=19101"
     },
     {
       "slot": "staff",
@@ -591,9 +597,9 @@
     },
     {
       "slot": "staff",
-      "id": 272850,
-      "name": "Premier Grand Marshal's Stave",
-      "obtain_ru": "PvP · R14",
+      "id": 272603,
+      "name": "Premier High Warlord's War Staff",
+      "obtain_ru": "Оргриммар · R14",
       "stats": {
         "stamina": 36,
         "intellect": 20,
@@ -601,7 +607,7 @@
         "penetration": 5.0
       },
       "note_ru": "Долгосрочная цель",
-      "url": "https://www.wowhead.com/forever/item=272850"
+      "url": "https://www.wowhead.com/forever/item=272603"
     },
     {
       "slot": "main",
@@ -619,8 +625,8 @@
     },
     {
       "slot": "main",
-      "id": 20070,
-      "name": "Sageclaw",
+      "id": 20214,
+      "name": "Mindfang",
       "obtain_ru": "Кинжал · AB, превознесение",
       "stats": {
         "stamina": 8,
@@ -628,8 +634,8 @@
         "universal_sp": 88,
         "spell_crit_pct": 1.0
       },
-      "note_ru": "Броня +30",
-      "url": "https://www.wowhead.com/forever/item=20070"
+      "note_ru": "Осквернители · броня +30",
+      "url": "https://www.wowhead.com/forever/item=20214"
     },
     {
       "slot": "main",
@@ -660,9 +666,9 @@
     },
     {
       "slot": "main",
-      "id": 272856,
-      "name": "Premier Grand Marshal's Mageblade",
-      "obtain_ru": "Кинжал · PvP, R14",
+      "id": 272683,
+      "name": "Premier High Warlord's Spellblade",
+      "obtain_ru": "Кинжал · Оргриммар, R14",
       "stats": {
         "stamina": 8,
         "intellect": 7,
@@ -670,21 +676,23 @@
         "spell_crit_pct": 1.0
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=272856"
+      "url": "https://www.wowhead.com/forever/item=272683"
     },
     {
       "slot": "off",
       "id": 279912,
       "name": "Faintly Glowing Orb",
-      "obtain_ru": "The Shaper's Terrace · квест",
+      "obtain_ru": "The Shaper's Terrace · The Dark Crystal",
       "stats": {
         "stamina": 13,
         "intellect": 0,
         "universal_sp": 11,
         "spirit": 8.0
       },
-      "note_ru": "Mapping the Way Forward / The Dark Crystal. Награда на выбор",
-      "url": "https://www.wowhead.com/forever/item=279912"
+      "note_ru": "Награда на выбор",
+      "url": "https://www.wowhead.com/forever/item=279912",
+      "quest_id": 95926,
+      "quest_url": "https://www.wowhead.com/forever/quest=95926"
     },
     {
       "slot": "off",
@@ -787,25 +795,25 @@
     },
     {
       "slot": "off",
-      "id": 278158,
-      "name": "Premier Grand Marshal's Tome of Power",
-      "obtain_ru": "PvP · R14",
+      "id": 272685,
+      "name": "Premier High Warlord's Tome of Destruction",
+      "obtain_ru": "Оргриммар · R14",
       "stats": {
         "stamina": 15,
         "intellect": 14,
         "universal_sp": 18
       },
       "note_ru": "Долгосрочная цель",
-      "url": "https://www.wowhead.com/forever/item=278158"
+      "url": "https://www.wowhead.com/forever/item=272685"
     }
   ],
   "set_ids": [
-    272725,
-    272724,
-    272722,
-    272703,
-    272723,
-    272701
+    272457,
+    272680,
+    272459,
+    272455,
+    272458,
+    272453
   ],
   "set_bonuses": {
     "2": {
@@ -842,14 +850,14 @@
     {
       "title_ru": "Ректор · первая линия",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -878,14 +886,14 @@
     {
       "title_ru": "Арати · крит",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -893,7 +901,7 @@
         18850,
         12930,
         19108,
-        20069
+        20220
       ],
       "totals": {
         "stamina": 256,
@@ -914,14 +922,14 @@
     {
       "title_ru": "Альтерак · почтение",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -929,7 +937,7 @@
         18850,
         12930,
         19108,
-        19102
+        19101
       ],
       "totals": {
         "stamina": 263,
@@ -950,14 +958,14 @@
     {
       "title_ru": "Стихии · лёд",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -988,14 +996,14 @@
     {
       "title_ru": "Меч + сфера · запас HP",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -1025,14 +1033,14 @@
     {
       "title_ru": "Меч + Теразан · АоЕ",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -1062,14 +1070,14 @@
     {
       "title_ru": "Меч + книга · лёд",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -1099,14 +1107,14 @@
     {
       "title_ru": "Кинжал Арати + сфера",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -1114,7 +1122,7 @@
         18850,
         12930,
         19108,
-        20070,
+        20214,
         279912
       ],
       "totals": {
@@ -1136,14 +1144,14 @@
     {
       "title_ru": "Шоло + Линкен",
       "ids": [
-        272725,
-        272724,
-        272722,
-        272703,
-        272723,
-        272701,
-        272747,
-        272748,
+        272457,
+        272680,
+        272459,
+        272455,
+        272458,
+        272453,
+        272503,
+        272502,
         19426,
         18509,
         22433,
@@ -1173,14 +1181,14 @@
     }
   ],
   "common_ids": [
-    272725,
-    272724,
-    272722,
-    272703,
-    272723,
-    272701,
-    272747,
-    272748,
+    272457,
+    272680,
+    272459,
+    272455,
+    272458,
+    272453,
+    272503,
+    272502,
     19426,
     18509,
     22433,
@@ -1192,8 +1200,9 @@
   "sources": [
     "https://mobalytics.gg/wow-forever/classes/mage-pvp-gear",
     "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
-    "https://foreverjournal.pro/pvp/alterac-valley",
-    "https://foreverjournal.pro/pvp/warsong-gulch"
+    "https://www.wowhead.com/forever/faction=729",
+    "https://www.wowhead.com/forever/faction=889",
+    "https://www.wowhead.com/forever/faction=510"
   ],
   "all_weapon_options": [
     {
@@ -1218,7 +1227,7 @@
     },
     {
       "weapon_ids": [
-        20069
+        20220
       ],
       "totals_with_common_ids": {
         "stamina": 256,
@@ -1238,7 +1247,7 @@
     },
     {
       "weapon_ids": [
-        19102
+        19101
       ],
       "totals_with_common_ids": {
         "stamina": 263,
@@ -1341,7 +1350,7 @@
     },
     {
       "weapon_ids": [
-        272850
+        272603
       ],
       "totals_with_common_ids": {
         "stamina": 274,
@@ -1535,7 +1544,7 @@
     {
       "weapon_ids": [
         22383,
-        278158
+        272685
       ],
       "totals_with_common_ids": {
         "stamina": 267,
@@ -1555,7 +1564,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         279912
       ],
       "totals_with_common_ids": {
@@ -1576,7 +1585,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         19315
       ],
       "totals_with_common_ids": {
@@ -1597,7 +1606,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         19310
       ],
       "totals_with_common_ids": {
@@ -1618,7 +1627,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         19312
       ],
       "totals_with_common_ids": {
@@ -1640,7 +1649,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         11904
       ],
       "totals_with_common_ids": {
@@ -1661,7 +1670,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         18695
       ],
       "totals_with_common_ids": {
@@ -1683,7 +1692,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         19308
       ],
       "totals_with_common_ids": {
@@ -1706,7 +1715,7 @@
     },
     {
       "weapon_ids": [
-        20070,
+        20214,
         13524
       ],
       "totals_with_common_ids": {
@@ -1727,8 +1736,8 @@
     },
     {
       "weapon_ids": [
-        20070,
-        278158
+        20214,
+        272685
       ],
       "totals_with_common_ids": {
         "stamina": 261,
@@ -1928,7 +1937,7 @@
     {
       "weapon_ids": [
         13964,
-        278158
+        272685
       ],
       "totals_with_common_ids": {
         "stamina": 253,
@@ -2122,7 +2131,7 @@
     {
       "weapon_ids": [
         17780,
-        278158
+        272685
       ],
       "totals_with_common_ids": {
         "stamina": 253,
@@ -2142,7 +2151,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         279912
       ],
       "totals_with_common_ids": {
@@ -2163,7 +2172,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         19315
       ],
       "totals_with_common_ids": {
@@ -2184,7 +2193,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         19310
       ],
       "totals_with_common_ids": {
@@ -2205,7 +2214,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         19312
       ],
       "totals_with_common_ids": {
@@ -2227,7 +2236,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         11904
       ],
       "totals_with_common_ids": {
@@ -2248,7 +2257,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         18695
       ],
       "totals_with_common_ids": {
@@ -2270,7 +2279,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         19308
       ],
       "totals_with_common_ids": {
@@ -2293,7 +2302,7 @@
     },
     {
       "weapon_ids": [
-        272856,
+        272683,
         13524
       ],
       "totals_with_common_ids": {
@@ -2314,8 +2323,8 @@
     },
     {
       "weapon_ids": [
-        272856,
-        278158
+        272683,
+        272685
       ],
       "totals_with_common_ids": {
         "stamina": 261,
