@@ -1,0 +1,2357 @@
+{
+  "version": "1.0",
+  "as_of": "2026-12-12",
+  "game": "WoW Forever",
+  "faction": "Alliance",
+  "level": 60,
+  "talents": "17/0/34",
+  "scope_ru": "Рекомендации для первой линии 40×40. Таланты, бафы, проки и базовые статы исключены. Только перечисленные характеристики. Ноль по умолчанию для отсутствующих полей stats. Крит и меткость в процентных пунктах. Указан бонус от предметов, а не итоговый урон или HP персонажа.",
+  "items": [
+    {
+      "slot": "head",
+      "id": 272725,
+      "name": "Premier Silk Crown",
+      "obtain_ru": "Голова · 9 000 + 15 AV",
+      "stats": {
+        "stamina": 25,
+        "intellect": 12,
+        "universal_sp": 11,
+        "spell_crit_pct": 0.5
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272725"
+    },
+    {
+      "slot": "shoulder",
+      "id": 272724,
+      "name": "Premier Silk Spaulders",
+      "obtain_ru": "Плечи · 6 350 + 10 AB",
+      "stats": {
+        "stamina": 20,
+        "intellect": 10,
+        "universal_sp": 7
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272724"
+    },
+    {
+      "slot": "chest",
+      "id": 272722,
+      "name": "Premier Silk Raiment",
+      "obtain_ru": "Грудь · 9 350 + 15 AB",
+      "stats": {
+        "stamina": 25,
+        "intellect": 10,
+        "universal_sp": 14,
+        "spell_crit_pct": 0.5
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272722"
+    },
+    {
+      "slot": "hands",
+      "id": 272703,
+      "name": "Premier Silk Gloves",
+      "obtain_ru": "Кисти · 7 500 + 10 WSG",
+      "stats": {
+        "stamina": 19,
+        "intellect": 10,
+        "universal_sp": 12
+      },
+      "note_ru": "Щит маны поглощает на 285 больше",
+      "url": "https://www.wowhead.com/forever/item=272703"
+    },
+    {
+      "slot": "legs",
+      "id": 272723,
+      "name": "Premier Silk Leggings",
+      "obtain_ru": "Ноги · 9 000 + 15 WSG",
+      "stats": {
+        "stamina": 26,
+        "intellect": 11,
+        "universal_sp": 14
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272723"
+    },
+    {
+      "slot": "feet",
+      "id": 272701,
+      "name": "Premier Silk Boots",
+      "obtain_ru": "Ступни · 7 500 + 10 DI",
+      "stats": {
+        "stamina": 19,
+        "intellect": 12,
+        "universal_sp": 9
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272701"
+    },
+    {
+      "slot": "wrist",
+      "id": 272702,
+      "name": "Premier Silk Cuffs",
+      "obtain_ru": "Наручи · 4 500 + 10 WSG",
+      "stats": {
+        "stamina": 15,
+        "intellect": 6,
+        "universal_sp": 7
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272702"
+    },
+    {
+      "slot": "waist",
+      "id": 272700,
+      "name": "Premier Silk Sash",
+      "obtain_ru": "Пояс · 6 000 + 10 AB",
+      "stats": {
+        "stamina": 20,
+        "intellect": 10,
+        "universal_sp": 8
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272700"
+    },
+    {
+      "slot": "wrist",
+      "id": 272747,
+      "name": "Premier Knight-Captain's Silk Bracers",
+      "obtain_ru": "R8 · синие наручи + печать за 1 200",
+      "stats": {
+        "stamina": 20,
+        "intellect": 10,
+        "universal_sp": 12
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272747"
+    },
+    {
+      "slot": "waist",
+      "id": 272748,
+      "name": "Premier Knight-Captain's Silk Sash",
+      "obtain_ru": "R8 · синий пояс + печать за 1 500",
+      "stats": {
+        "stamina": 26,
+        "intellect": 15,
+        "universal_sp": 14
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272748"
+    },
+    {
+      "slot": "neck",
+      "id": 19426,
+      "name": "Orb of the Darkmoon",
+      "obtain_ru": "Новолуние · 1 200 купонов",
+      "stats": {
+        "stamina": 11,
+        "intellect": 0,
+        "universal_sp": 22,
+        "spirit": 8.0
+      },
+      "note_ru": "Сфера в слот шеи",
+      "url": "https://www.wowhead.com/forever/item=19426"
+    },
+    {
+      "slot": "neck",
+      "id": 22403,
+      "name": "Nacreous Shell Necklace",
+      "obtain_ru": "Стратхольм · пушкарь Вилли",
+      "stats": {
+        "stamina": 7,
+        "intellect": 8,
+        "universal_sp": 9,
+        "hit_pct": 1.0
+      },
+      "note_ru": "Замена после ярмарки",
+      "url": "https://www.wowhead.com/forever/item=22403"
+    },
+    {
+      "slot": "neck",
+      "id": 19098,
+      "name": "Stormpike Sage's Pendant",
+      "obtain_ru": "AV · уважение",
+      "stats": {
+        "stamina": 10,
+        "intellect": 10,
+        "universal_sp": 0,
+        "mp5": 4.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=19098"
+    },
+    {
+      "slot": "neck",
+      "id": 12103,
+      "name": "Star of Mystaria",
+      "obtain_ru": "Стратхольм · Датрохан",
+      "stats": {
+        "stamina": 7,
+        "intellect": 7,
+        "universal_sp": 0,
+        "spirit": 7.0,
+        "hit_pct": 1.3
+      },
+      "note_ru": "Меткость по подсказке Wowhead",
+      "url": "https://www.wowhead.com/forever/item=12103"
+    },
+    {
+      "slot": "neck",
+      "id": 23125,
+      "name": "Chains of the Lich",
+      "obtain_ru": "Стратхольм · Бальзафон",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 22
+      },
+      "note_ru": "Проверь доступность события",
+      "url": "https://www.wowhead.com/forever/item=23125"
+    },
+    {
+      "slot": "back",
+      "id": 18509,
+      "name": "Chromatic Cloak",
+      "obtain_ru": "Кожевничество · BoE / аукцион",
+      "stats": {
+        "stamina": 10,
+        "intellect": 0,
+        "universal_sp": 0,
+        "spell_crit_pct": 1.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0
+      },
+      "note_ru": "Против огня и тьмы",
+      "url": "https://www.wowhead.com/forever/item=18509"
+    },
+    {
+      "slot": "back",
+      "id": 19086,
+      "name": "Stormpike Sage's Cloak",
+      "obtain_ru": "AV · уважение",
+      "stats": {
+        "stamina": 11,
+        "intellect": 0,
+        "universal_sp": 14,
+        "frost_res": 5.0
+      },
+      "note_ru": "Стабильный урон и защита от льда",
+      "url": "https://www.wowhead.com/forever/item=19086"
+    },
+    {
+      "slot": "back",
+      "id": 18510,
+      "name": "Hide of the Wild",
+      "obtain_ru": "Кожевничество · BoE / аукцион",
+      "stats": {
+        "stamina": 8,
+        "intellect": 10,
+        "universal_sp": 14
+      },
+      "note_ru": "Лечение +42",
+      "url": "https://www.wowhead.com/forever/item=18510"
+    },
+    {
+      "slot": "back",
+      "id": 11930,
+      "name": "The Emperor's New Cape",
+      "obtain_ru": "BRD · Император Тауриссан",
+      "stats": {
+        "stamina": 16,
+        "intellect": 0,
+        "universal_sp": 0
+      },
+      "note_ru": "Ловкость +8",
+      "url": "https://www.wowhead.com/forever/item=11930"
+    },
+    {
+      "slot": "back",
+      "id": 11623,
+      "name": "Spritecaster Cape",
+      "obtain_ru": "BRD · псарь Гребмар",
+      "stats": {
+        "stamina": 5,
+        "intellect": 6,
+        "universal_sp": 14,
+        "spirit": 6.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=11623"
+    },
+    {
+      "slot": "back",
+      "id": 272411,
+      "name": "Arcanoweave Cloak",
+      "obtain_ru": "Тернистая долина · Pix Xizzix",
+      "stats": {
+        "stamina": 0,
+        "intellect": 8,
+        "universal_sp": 16,
+        "hit_pct": 1.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272411"
+    },
+    {
+      "slot": "back",
+      "id": 272578,
+      "name": "Premier Sergeant's Cloak",
+      "obtain_ru": "PvP · R3",
+      "stats": {
+        "stamina": 8,
+        "intellect": 8,
+        "universal_sp": 0,
+        "spirit": 8.0
+      },
+      "note_ru": "Сила и ловкость +8",
+      "url": "https://www.wowhead.com/forever/item=272578"
+    },
+    {
+      "slot": "back",
+      "id": 18389,
+      "name": "Cloak of the Cosmos",
+      "obtain_ru": "Dire Maul",
+      "stats": {
+        "stamina": 7,
+        "intellect": 14,
+        "universal_sp": 7
+      },
+      "note_ru": "Лечение +20",
+      "url": "https://www.wowhead.com/forever/item=18389"
+    },
+    {
+      "slot": "ring",
+      "id": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "obtain_ru": "Шоло · Гандлинг",
+      "stats": {
+        "stamina": 10,
+        "intellect": 0,
+        "universal_sp": 11,
+        "spell_crit_pct": 1.0
+      },
+      "note_ru": "Первое кольцо",
+      "url": "https://www.wowhead.com/forever/item=22433"
+    },
+    {
+      "slot": "ring",
+      "id": 22339,
+      "name": "Rune Band of Wizardry",
+      "obtain_ru": "UBRS · призыв Вальтхалака",
+      "stats": {
+        "stamina": 7,
+        "intellect": 0,
+        "universal_sp": 13,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0
+      },
+      "note_ru": "Второе при необходимости меткости",
+      "url": "https://www.wowhead.com/forever/item=22339"
+    },
+    {
+      "slot": "ring",
+      "id": 19522,
+      "name": "Lorekeeper's Ring",
+      "obtain_ru": "WSG · уважение, версия для 58 ур.",
+      "stats": {
+        "stamina": 8,
+        "intellect": 0,
+        "universal_sp": 14,
+        "mp5": 4.0
+      },
+      "note_ru": "Второе при достаточной меткости",
+      "url": "https://www.wowhead.com/forever/item=19522"
+    },
+    {
+      "slot": "ring",
+      "id": 11824,
+      "name": "Cyclopean Band",
+      "obtain_ru": "BRD · арена, Ок'тор",
+      "stats": {
+        "stamina": 8,
+        "intellect": 7,
+        "universal_sp": 9,
+        "spirit": 4.0
+      },
+      "note_ru": "Сила +4",
+      "url": "https://www.wowhead.com/forever/item=11824"
+    },
+    {
+      "slot": "ring",
+      "id": 12543,
+      "name": "Songstone of Ironforge",
+      "obtain_ru": "BRD · The Princess’s Surprise",
+      "stats": {
+        "stamina": 0,
+        "intellect": 7,
+        "universal_sp": 18,
+        "penetration": 2.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=12543"
+    },
+    {
+      "slot": "ring",
+      "id": 21563,
+      "name": "Don Rodrigo's Band",
+      "obtain_ru": "AV · превознесение",
+      "stats": {
+        "stamina": 6,
+        "intellect": 0,
+        "universal_sp": 0,
+        "spell_crit_pct": 1.0,
+        "penetration": 5.0
+      },
+      "note_ru": "Отдельная группа уникальности Band of Don",
+      "url": "https://www.wowhead.com/forever/item=21563"
+    },
+    {
+      "slot": "ring",
+      "id": 272406,
+      "name": "Channeler's Ring",
+      "obtain_ru": "Тернистая долина · Pix Xizzix",
+      "stats": {
+        "stamina": 0,
+        "intellect": 14,
+        "universal_sp": 9,
+        "hit_pct": 1.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272406"
+    },
+    {
+      "slot": "trinket",
+      "id": 18859,
+      "name": "Insignia of the Alliance",
+      "obtain_ru": "Штормград · PvP, версия мага",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 0
+      },
+      "note_ru": "Страх, превращение, замедление · КД 5 мин",
+      "url": "https://www.wowhead.com/forever/item=18859"
+    },
+    {
+      "slot": "trinket",
+      "id": 12930,
+      "name": "Briarwood Reed",
+      "obtain_ru": "UBRS · Джед Руновед",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 15
+      },
+      "note_ru": "В болотах 30 SP вместо 15. Скрывает от выслеживания",
+      "url": "https://www.wowhead.com/forever/item=12930"
+    },
+    {
+      "slot": "trinket",
+      "id": 13968,
+      "name": "Eye of the Beast",
+      "obtain_ru": "UBRS · General Drakkisath's Demise",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 0,
+        "spell_crit_pct": 1.0
+      },
+      "note_ru": "Крит заклинаний",
+      "url": "https://www.wowhead.com/forever/item=13968"
+    },
+    {
+      "slot": "wand",
+      "id": 19108,
+      "name": "Wand of Biting Cold",
+      "obtain_ru": "AV · Hero of the Stormpike",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 0,
+        "frost_only": 16.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=19108"
+    },
+    {
+      "slot": "wand",
+      "id": 13938,
+      "name": "Bonecreeper Stylus",
+      "obtain_ru": "Шоло · Гандлинг",
+      "stats": {
+        "stamina": 0,
+        "intellect": 5,
+        "universal_sp": 11
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=13938"
+    },
+    {
+      "slot": "staff",
+      "id": 13937,
+      "name": "Headmaster's Charge",
+      "obtain_ru": "Шоло · Гандлинг",
+      "stats": {
+        "stamina": 30,
+        "intellect": 0,
+        "universal_sp": 90,
+        "spirit": 20.0
+      },
+      "note_ru": "Ректор · активный баф группы в расчёт не входит",
+      "url": "https://www.wowhead.com/forever/item=13937"
+    },
+    {
+      "slot": "staff",
+      "id": 20069,
+      "name": "Ironbark Staff",
+      "obtain_ru": "AB · превознесение",
+      "stats": {
+        "stamina": 18,
+        "intellect": 15,
+        "universal_sp": 88,
+        "spell_crit_pct": 2.0
+      },
+      "note_ru": "Броня +120",
+      "url": "https://www.wowhead.com/forever/item=20069"
+    },
+    {
+      "slot": "staff",
+      "id": 19102,
+      "name": "Crackling Staff",
+      "obtain_ru": "AV · почтение",
+      "stats": {
+        "stamina": 25,
+        "intellect": 25,
+        "universal_sp": 74
+      },
+      "note_ru": "Покупка без случайного дропа",
+      "url": "https://www.wowhead.com/forever/item=19102"
+    },
+    {
+      "slot": "staff",
+      "id": 944,
+      "name": "Elemental Mage Staff",
+      "obtain_ru": "Мировой BoE · аукцион",
+      "stats": {
+        "stamina": 0,
+        "intellect": 26,
+        "universal_sp": 0,
+        "frost_only": 100.0,
+        "penetration": 8.0,
+        "fire_res": 10.0,
+        "frost_res": 10.0
+      },
+      "note_ru": "Также +100 к огню",
+      "url": "https://www.wowhead.com/forever/item=944"
+    },
+    {
+      "slot": "staff",
+      "id": 22335,
+      "name": "Lord Valthalak's Staff of Command",
+      "obtain_ru": "UBRS · призыв Вальтхалака",
+      "stats": {
+        "stamina": 21,
+        "intellect": 21,
+        "universal_sp": 72,
+        "hit_pct": 1.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=22335"
+    },
+    {
+      "slot": "staff",
+      "id": 18534,
+      "name": "Rod of the Ogre Magi",
+      "obtain_ru": "Dire Maul North · Tribute",
+      "stats": {
+        "stamina": 14,
+        "intellect": 20,
+        "universal_sp": 72,
+        "spirit": 11.0,
+        "spell_crit_pct": 1.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=18534"
+    },
+    {
+      "slot": "staff",
+      "id": 812,
+      "name": "Glowing Brightwood Staff",
+      "obtain_ru": "Мировой BoE · аукцион",
+      "stats": {
+        "stamina": 15,
+        "intellect": 29,
+        "universal_sp": 50,
+        "spirit": 9.0,
+        "nature_res": 15.0
+      },
+      "note_ru": "Лечение +150",
+      "url": "https://www.wowhead.com/forever/item=812"
+    },
+    {
+      "slot": "staff",
+      "id": 272850,
+      "name": "Premier Grand Marshal's Stave",
+      "obtain_ru": "PvP · R14",
+      "stats": {
+        "stamina": 36,
+        "intellect": 20,
+        "universal_sp": 94,
+        "penetration": 5.0
+      },
+      "note_ru": "Долгосрочная цель",
+      "url": "https://www.wowhead.com/forever/item=272850"
+    },
+    {
+      "slot": "main",
+      "id": 22383,
+      "name": "Sageblade",
+      "obtain_ru": "Меч · кузнец 300 / аукцион",
+      "stats": {
+        "stamina": 14,
+        "intellect": 6,
+        "universal_sp": 94,
+        "hit_pct": 1.0
+      },
+      "note_ru": "Клинок мудреца",
+      "url": "https://www.wowhead.com/forever/item=22383"
+    },
+    {
+      "slot": "main",
+      "id": 20070,
+      "name": "Sageclaw",
+      "obtain_ru": "Кинжал · AB, превознесение",
+      "stats": {
+        "stamina": 8,
+        "intellect": 0,
+        "universal_sp": 88,
+        "spell_crit_pct": 1.0
+      },
+      "note_ru": "Броня +30",
+      "url": "https://www.wowhead.com/forever/item=20070"
+    },
+    {
+      "slot": "main",
+      "id": 13964,
+      "name": "Witchblade",
+      "obtain_ru": "Кинжал · Шоло, Гандлинг",
+      "stats": {
+        "stamina": 0,
+        "intellect": 8,
+        "universal_sp": 72,
+        "penetration": 4.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=13964"
+    },
+    {
+      "slot": "main",
+      "id": 17780,
+      "name": "Blade of Eternal Darkness",
+      "obtain_ru": "Кинжал · Мародон, принцесса",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 62
+      },
+      "note_ru": "Прок 112 тьмой и 104 маны. Частоту на АоЕ не проверяли",
+      "url": "https://www.wowhead.com/forever/item=17780"
+    },
+    {
+      "slot": "main",
+      "id": 272856,
+      "name": "Premier Grand Marshal's Mageblade",
+      "obtain_ru": "Кинжал · PvP, R14",
+      "stats": {
+        "stamina": 8,
+        "intellect": 7,
+        "universal_sp": 94,
+        "spell_crit_pct": 1.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=272856"
+    },
+    {
+      "slot": "off",
+      "id": 279912,
+      "name": "Faintly Glowing Orb",
+      "obtain_ru": "The Shaper's Terrace · квест",
+      "stats": {
+        "stamina": 13,
+        "intellect": 0,
+        "universal_sp": 11,
+        "spirit": 8.0
+      },
+      "note_ru": "Mapping the Way Forward / The Dark Crystal. Награда на выбор",
+      "url": "https://www.wowhead.com/forever/item=279912"
+    },
+    {
+      "slot": "off",
+      "id": 19315,
+      "name": "Therazane's Touch",
+      "obtain_ru": "AV · превознесение",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 29
+      },
+      "note_ru": "Общий урон для льда и АЕ",
+      "url": "https://www.wowhead.com/forever/item=19315"
+    },
+    {
+      "slot": "off",
+      "id": 19310,
+      "name": "Tome of the Ice Lord",
+      "obtain_ru": "AV · превознесение",
+      "stats": {
+        "stamina": 0,
+        "intellect": 8,
+        "universal_sp": 0,
+        "frost_only": 31.0
+      },
+      "note_ru": "Ледяной прокаст",
+      "url": "https://www.wowhead.com/forever/item=19310"
+    },
+    {
+      "slot": "off",
+      "id": 19312,
+      "name": "Lei of the Lifegiver",
+      "obtain_ru": "AV · превознесение",
+      "stats": {
+        "stamina": 11,
+        "intellect": 0,
+        "universal_sp": 12,
+        "mp5": 5.0
+      },
+      "note_ru": "Лечение +37",
+      "url": "https://www.wowhead.com/forever/item=19312"
+    },
+    {
+      "slot": "off",
+      "id": 11904,
+      "name": "Spirit of Aquementas",
+      "obtain_ru": "Ун’Горо · цепочка Линкена",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 21
+      },
+      "note_ru": "It's Dangerous to Go Alone",
+      "url": "https://www.wowhead.com/forever/item=11904"
+    },
+    {
+      "slot": "off",
+      "id": 18695,
+      "name": "Spellbound Tome",
+      "obtain_ru": "Шоло · Рас Ледяной Шёпот",
+      "stats": {
+        "stamina": 6,
+        "intellect": 16,
+        "universal_sp": 0,
+        "penetration": 2.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=18695"
+    },
+    {
+      "slot": "off",
+      "id": 19308,
+      "name": "Tome of Arcane Domination",
+      "obtain_ru": "AV · превознесение",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 0,
+        "arcane_only": 31.0,
+        "mp5": 3.0
+      },
+      "note_ru": "Только тайная магия",
+      "url": "https://www.wowhead.com/forever/item=19308"
+    },
+    {
+      "slot": "off",
+      "id": 13524,
+      "name": "Skull of Burning Shadows",
+      "obtain_ru": "Стратхольм · Maleki the Pallid",
+      "stats": {
+        "stamina": 0,
+        "intellect": 0,
+        "universal_sp": 0,
+        "hit_pct": 1.0,
+        "fire_res": 10.0,
+        "shadow_res": 10.0
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=13524"
+    },
+    {
+      "slot": "off",
+      "id": 278158,
+      "name": "Premier Grand Marshal's Tome of Power",
+      "obtain_ru": "PvP · R14",
+      "stats": {
+        "stamina": 15,
+        "intellect": 14,
+        "universal_sp": 18
+      },
+      "note_ru": "Долгосрочная цель",
+      "url": "https://www.wowhead.com/forever/item=278158"
+    }
+  ],
+  "set_ids": [
+    272725,
+    272724,
+    272722,
+    272703,
+    272723,
+    272701
+  ],
+  "set_bonuses": {
+    "2": {
+      "universal_sp": 23
+    },
+    "4": {
+      "blink_cooldown_delta_sec": -2
+    },
+    "6": {
+      "stamina": 20
+    }
+  },
+  "enchant_by_slot": {
+    "staff": {
+      "id": 273601,
+      "universal_sp": 65
+    },
+    "main": {
+      "id": 273570,
+      "universal_sp": 30
+    },
+    "off": {
+      "id": 273598,
+      "intellect": 9
+    }
+  },
+  "hp_per_extra_stamina_above_20": 15,
+  "conditional_extra_sp": {
+    "12930": {
+      "marsh_or_swamp": 15
+    }
+  },
+  "presets": [
+    {
+      "title_ru": "Ректор · первая линия",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        13937
+      ],
+      "totals": {
+        "stamina": 268,
+        "universal_sp": 332,
+        "intellect": 90,
+        "spell_crit_pct": 3.0,
+        "spirit": 28.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 4020,
+        "frost_sp": 348.0,
+        "arcane_sp": 332
+      }
+    },
+    {
+      "title_ru": "Арати · крит",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        20069
+      ],
+      "totals": {
+        "stamina": 256,
+        "universal_sp": 330,
+        "intellect": 105,
+        "spell_crit_pct": 5.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3840,
+        "frost_sp": 346.0,
+        "arcane_sp": 330
+      }
+    },
+    {
+      "title_ru": "Альтерак · почтение",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        19102
+      ],
+      "totals": {
+        "stamina": 263,
+        "universal_sp": 316,
+        "intellect": 115,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3945,
+        "frost_sp": 332.0,
+        "arcane_sp": 316
+      }
+    },
+    {
+      "title_ru": "Стихии · лёд",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        944
+      ],
+      "totals": {
+        "stamina": 238,
+        "universal_sp": 242,
+        "intellect": 116,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 116.0,
+        "penetration": 8.0,
+        "frost_res": 10.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 358.0,
+        "arcane_sp": 242
+      }
+    },
+    {
+      "title_ru": "Меч + сфера · запас HP",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        22383,
+        279912
+      ],
+      "totals": {
+        "stamina": 265,
+        "universal_sp": 312,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3975,
+        "frost_sp": 328.0,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "title_ru": "Меч + Теразан · АоЕ",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        22383,
+        19315
+      ],
+      "totals": {
+        "stamina": 252,
+        "universal_sp": 330,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 346.0,
+        "arcane_sp": 330
+      }
+    },
+    {
+      "title_ru": "Меч + книга · лёд",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        22383,
+        19310
+      ],
+      "totals": {
+        "stamina": 252,
+        "universal_sp": 301,
+        "intellect": 113,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 47.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 348.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "title_ru": "Кинжал Арати + сфера",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        20070,
+        279912
+      ],
+      "totals": {
+        "stamina": 259,
+        "universal_sp": 306,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3885,
+        "frost_sp": 322.0,
+        "arcane_sp": 306
+      }
+    },
+    {
+      "title_ru": "Шоло + Линкен",
+      "ids": [
+        272725,
+        272724,
+        272722,
+        272703,
+        272723,
+        272701,
+        272747,
+        272748,
+        19426,
+        18509,
+        22433,
+        22339,
+        18859,
+        12930,
+        19108,
+        13964,
+        11904
+      ],
+      "totals": {
+        "stamina": 238,
+        "universal_sp": 300,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 316.0,
+        "arcane_sp": 300
+      }
+    }
+  ],
+  "common_ids": [
+    272725,
+    272724,
+    272722,
+    272703,
+    272723,
+    272701,
+    272747,
+    272748,
+    19426,
+    18509,
+    22433,
+    22339,
+    18859,
+    12930,
+    19108
+  ],
+  "sources": [
+    "https://mobalytics.gg/wow-forever/classes/mage-pvp-gear",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026",
+    "https://foreverjournal.pro/pvp/alterac-valley",
+    "https://foreverjournal.pro/pvp/warsong-gulch"
+  ],
+  "all_weapon_options": [
+    {
+      "weapon_ids": [
+        13937
+      ],
+      "totals_with_common_ids": {
+        "stamina": 268,
+        "universal_sp": 332,
+        "intellect": 90,
+        "spell_crit_pct": 3.0,
+        "spirit": 28.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 4020,
+        "frost_sp": 348.0,
+        "arcane_sp": 332
+      }
+    },
+    {
+      "weapon_ids": [
+        20069
+      ],
+      "totals_with_common_ids": {
+        "stamina": 256,
+        "universal_sp": 330,
+        "intellect": 105,
+        "spell_crit_pct": 5.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3840,
+        "frost_sp": 346.0,
+        "arcane_sp": 330
+      }
+    },
+    {
+      "weapon_ids": [
+        19102
+      ],
+      "totals_with_common_ids": {
+        "stamina": 263,
+        "universal_sp": 316,
+        "intellect": 115,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3945,
+        "frost_sp": 332.0,
+        "arcane_sp": 316
+      }
+    },
+    {
+      "weapon_ids": [
+        944
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 242,
+        "intellect": 116,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 116.0,
+        "penetration": 8.0,
+        "frost_res": 10.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 358.0,
+        "arcane_sp": 242
+      }
+    },
+    {
+      "weapon_ids": [
+        22335
+      ],
+      "totals_with_common_ids": {
+        "stamina": 259,
+        "universal_sp": 314,
+        "intellect": 111,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3885,
+        "frost_sp": 330.0,
+        "arcane_sp": 314
+      }
+    },
+    {
+      "weapon_ids": [
+        18534
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 314,
+        "intellect": 110,
+        "spell_crit_pct": 4.0,
+        "spirit": 19.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 330.0,
+        "arcane_sp": 314
+      }
+    },
+    {
+      "weapon_ids": [
+        812
+      ],
+      "totals_with_common_ids": {
+        "stamina": 253,
+        "universal_sp": 292,
+        "intellect": 119,
+        "spell_crit_pct": 3.0,
+        "spirit": 17.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "nature_res": 15.0,
+        "hp_from_gear": 3795,
+        "frost_sp": 308.0,
+        "arcane_sp": 292
+      }
+    },
+    {
+      "weapon_ids": [
+        272850
+      ],
+      "totals_with_common_ids": {
+        "stamina": 274,
+        "universal_sp": 336,
+        "intellect": 110,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 5.0,
+        "hp_from_gear": 4110,
+        "frost_sp": 352.0,
+        "arcane_sp": 336
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        279912
+      ],
+      "totals_with_common_ids": {
+        "stamina": 265,
+        "universal_sp": 312,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3975,
+        "frost_sp": 328.0,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        19315
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 330,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 346.0,
+        "arcane_sp": 330
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        19310
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 301,
+        "intellect": 113,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 47.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 348.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        19312
+      ],
+      "totals_with_common_ids": {
+        "stamina": 263,
+        "universal_sp": 313,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "mp5": 5.0,
+        "hp_from_gear": 3945,
+        "frost_sp": 329.0,
+        "arcane_sp": 313
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        11904
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 322,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 338.0,
+        "arcane_sp": 322
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        18695
+      ],
+      "totals_with_common_ids": {
+        "stamina": 258,
+        "universal_sp": 301,
+        "intellect": 121,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 2.0,
+        "hp_from_gear": 3870,
+        "frost_sp": 317.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        19308
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 301,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "arcane_only": 31.0,
+        "mp5": 3.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 317.0,
+        "arcane_sp": 332.0
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        13524
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 301,
+        "intellect": 105,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 22.0,
+        "hit_pct": 3.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 317.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        278158
+      ],
+      "totals_with_common_ids": {
+        "stamina": 267,
+        "universal_sp": 319,
+        "intellect": 119,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 4005,
+        "frost_sp": 335.0,
+        "arcane_sp": 319
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        279912
+      ],
+      "totals_with_common_ids": {
+        "stamina": 259,
+        "universal_sp": 306,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3885,
+        "frost_sp": 322.0,
+        "arcane_sp": 306
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        19315
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 324,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 340.0,
+        "arcane_sp": 324
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        19310
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 295,
+        "intellect": 107,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 47.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 342.0,
+        "arcane_sp": 295
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        19312
+      ],
+      "totals_with_common_ids": {
+        "stamina": 257,
+        "universal_sp": 307,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "mp5": 5.0,
+        "hp_from_gear": 3855,
+        "frost_sp": 323.0,
+        "arcane_sp": 307
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        11904
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 316,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 332.0,
+        "arcane_sp": 316
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        18695
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 295,
+        "intellect": 115,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 2.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 311.0,
+        "arcane_sp": 295
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        19308
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 295,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "arcane_only": 31.0,
+        "mp5": 3.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 311.0,
+        "arcane_sp": 326.0
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        13524
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 295,
+        "intellect": 99,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 22.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 311.0,
+        "arcane_sp": 295
+      }
+    },
+    {
+      "weapon_ids": [
+        20070,
+        278158
+      ],
+      "totals_with_common_ids": {
+        "stamina": 261,
+        "universal_sp": 313,
+        "intellect": 113,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3915,
+        "frost_sp": 329.0,
+        "arcane_sp": 313
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        279912
+      ],
+      "totals_with_common_ids": {
+        "stamina": 251,
+        "universal_sp": 290,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3765,
+        "frost_sp": 306.0,
+        "arcane_sp": 290
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        19315
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 308,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 324.0,
+        "arcane_sp": 308
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        19310
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 279,
+        "intellect": 115,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 47.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 326.0,
+        "arcane_sp": 279
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        19312
+      ],
+      "totals_with_common_ids": {
+        "stamina": 249,
+        "universal_sp": 291,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "mp5": 5.0,
+        "hp_from_gear": 3735,
+        "frost_sp": 307.0,
+        "arcane_sp": 291
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        11904
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 300,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 316.0,
+        "arcane_sp": 300
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        18695
+      ],
+      "totals_with_common_ids": {
+        "stamina": 244,
+        "universal_sp": 279,
+        "intellect": 123,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 6.0,
+        "hp_from_gear": 3660,
+        "frost_sp": 295.0,
+        "arcane_sp": 279
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        19308
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 279,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "arcane_only": 31.0,
+        "mp5": 3.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 295.0,
+        "arcane_sp": 310.0
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        13524
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 279,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 22.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 295.0,
+        "arcane_sp": 279
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        278158
+      ],
+      "totals_with_common_ids": {
+        "stamina": 253,
+        "universal_sp": 297,
+        "intellect": 121,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 4.0,
+        "hp_from_gear": 3795,
+        "frost_sp": 313.0,
+        "arcane_sp": 297
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        279912
+      ],
+      "totals_with_common_ids": {
+        "stamina": 251,
+        "universal_sp": 280,
+        "intellect": 99,
+        "spell_crit_pct": 3.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3765,
+        "frost_sp": 296.0,
+        "arcane_sp": 280
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        19315
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 298,
+        "intellect": 99,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 314.0,
+        "arcane_sp": 298
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        19310
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 269,
+        "intellect": 107,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 47.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 316.0,
+        "arcane_sp": 269
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        19312
+      ],
+      "totals_with_common_ids": {
+        "stamina": 249,
+        "universal_sp": 281,
+        "intellect": 99,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "mp5": 5.0,
+        "hp_from_gear": 3735,
+        "frost_sp": 297.0,
+        "arcane_sp": 281
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        11904
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 290,
+        "intellect": 99,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 306.0,
+        "arcane_sp": 290
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        18695
+      ],
+      "totals_with_common_ids": {
+        "stamina": 244,
+        "universal_sp": 269,
+        "intellect": 115,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 2.0,
+        "hp_from_gear": 3660,
+        "frost_sp": 285.0,
+        "arcane_sp": 269
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        19308
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 269,
+        "intellect": 99,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "arcane_only": 31.0,
+        "mp5": 3.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 285.0,
+        "arcane_sp": 300.0
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        13524
+      ],
+      "totals_with_common_ids": {
+        "stamina": 238,
+        "universal_sp": 269,
+        "intellect": 99,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 22.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3570,
+        "frost_sp": 285.0,
+        "arcane_sp": 269
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        278158
+      ],
+      "totals_with_common_ids": {
+        "stamina": 253,
+        "universal_sp": 287,
+        "intellect": 113,
+        "spell_crit_pct": 3.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3795,
+        "frost_sp": 303.0,
+        "arcane_sp": 287
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        279912
+      ],
+      "totals_with_common_ids": {
+        "stamina": 259,
+        "universal_sp": 312,
+        "intellect": 106,
+        "spell_crit_pct": 4.0,
+        "spirit": 16.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3885,
+        "frost_sp": 328.0,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        19315
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 330,
+        "intellect": 106,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 346.0,
+        "arcane_sp": 330
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        19310
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 301,
+        "intellect": 114,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 47.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 348.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        19312
+      ],
+      "totals_with_common_ids": {
+        "stamina": 257,
+        "universal_sp": 313,
+        "intellect": 106,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "mp5": 5.0,
+        "hp_from_gear": 3855,
+        "frost_sp": 329.0,
+        "arcane_sp": 313
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        11904
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 322,
+        "intellect": 106,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 338.0,
+        "arcane_sp": 322
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        18695
+      ],
+      "totals_with_common_ids": {
+        "stamina": 252,
+        "universal_sp": 301,
+        "intellect": 122,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "penetration": 2.0,
+        "hp_from_gear": 3780,
+        "frost_sp": 317.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        19308
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 301,
+        "intellect": 106,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "arcane_only": 31.0,
+        "mp5": 3.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 317.0,
+        "arcane_sp": 332.0
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        13524
+      ],
+      "totals_with_common_ids": {
+        "stamina": 246,
+        "universal_sp": 301,
+        "intellect": 106,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 22.0,
+        "shadow_res": 22.0,
+        "hit_pct": 2.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3690,
+        "frost_sp": 317.0,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        272856,
+        278158
+      ],
+      "totals_with_common_ids": {
+        "stamina": 261,
+        "universal_sp": 319,
+        "intellect": 120,
+        "spell_crit_pct": 4.0,
+        "spirit": 8.0,
+        "fire_res": 12.0,
+        "shadow_res": 12.0,
+        "hit_pct": 1.0,
+        "arcane_res": 7.0,
+        "frost_only": 16.0,
+        "hp_from_gear": 3915,
+        "frost_sp": 335.0,
+        "arcane_sp": 319
+      }
+    }
+  ],
+  "rules": {
+    "enchants_applied_to_totals": true,
+    "marsh_or_swamp": false,
+    "hp_from_gear": "15 * stamina",
+    "arcane_sp": "universal_sp + arcane_only",
+    "frost_sp": "universal_sp + frost_only",
+    "rings": 2,
+    "trinkets": 2,
+    "allow_duplicate_ids": false,
+    "weapon_slots": [
+      [
+        "staff"
+      ],
+      [
+        "main",
+        "off"
+      ]
+    ],
+    "set_bonus_included": true
+  }
+}
