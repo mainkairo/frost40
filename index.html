@@ -24,7 +24,7 @@ tr.ony td:first-child{color:#d6aaff}tr.blue td:first-child{color:#80c3ff}
 <p><b>В таблице показан вклад всей экипировки.</b> HP = выносливость × 15 сверх первых 20. Крит заклинаний и меткость указаны в процентных пунктах только с вещей. SP — бонус школы, прямой пересчёт в урон заклинания невозможен без его коэффициента.</p>
 <p>Учтены бонусы сета и чары на оружии. Базовые статы, вклад интеллекта в крит, таланты, бафы, другие чары, щиты и проки исключены. Для Reed взято 15 SP вне болот. Доступность рецептов и предметов на конкретном мире проверяйте у продавца или в игре.</p>
 <h3>Если собираете рейд с нуля</h3><p>1. Клан Северного Волка (AV) на уважении даёт плащ и шею, на почтении — Whiteout Staff. У Всадников Песни Войны (WSG) на уважении бери Advisor’s Ring 58-го уровня. У Осквернителей (AB) на превознесении выбирай Ironbark Staff или Mindfang.</p><p>2. В Шоло у Гандлинга ищи Ректора, Маурисио, Witchblade и жезл. Для UBRS организуй призыв Вальтхалака за кольцом и посохом.</p><p>3. Если меткости уже хватает с талантами, замени кольцо Вальтхалака на Advisor’s Ring. Против мороза держи плащ AV. Цена BoE зависит от аукциона.</p>
-<div class="panel" id="calc"><h2>Подбор комплекта</h2><p><b>База — Premier Magus 6/6.</b> <span class="violet">Фиолетовые метки у Ректора, Стихий и вещей Ониксии.</span> <span class="blue">Синие — Whiteout Staff и Frostwolf Advisor’s Cloak.</span> <span class="gold">Золотой — инженерия.</span> За голову можно взять одну награду. Таблица выше всегда показывает общую базу.</p>
+<div class="panel" id="calc"><h2>Подбор комплекта</h2><p><b>База — Premier Magus 6/6.</b> <span class="violet">Фиолетовые метки у Ректора, Стихий и вещей Ониксии.</span> <span class="blue">Синие — Whiteout Staff, Frostwolf Advisor’s Cloak, Sageblade и Mindfang.</span> <span class="gold">Золотой — инженерия.</span> За голову можно взять одну награду. Таблица выше всегда показывает общую базу.</p>
 <button id="two">01　Посох</button> <button id="one">02　Меч или кинжал</button>
 <div id="tot" class="cards"></div><p id="other"></p><p id="gearState" aria-live="polite"></p><div class="fields" id="fields"></div><br>
 <label><input type="checkbox" checked id="en"> Чары оружия и оффхенда</label><label><input type="checkbox" id="wet"> Болотистая местность для Reed</label><br><button id="reset">Вернуть базу</button> <button id="save">Скачать выбор JSON</button><p role="status" id="notice"></p></div></section>
@@ -39,7 +39,7 @@ tr.ony td:first-child{color:#d6aaff}tr.blue td:first-child{color:#80c3ff}
 <p>Источники по предметам доступны по их названиям. Дополнительно <span id="sources"></span>. Срез справочников, без проверки на игровом сервере. Подбор для рейда до R14, без обязательных больших PvE-рейдов.</p></section></main>
 <script>
 const data={
-  "version": "1.3.0",
+  "version": "1.3.1",
   "as_of": "2026-12-13",
   "game": "WoW Forever",
   "faction": "Horde",
@@ -665,7 +665,8 @@ const data={
         "hit_pct": 1.0
       },
       "note_ru": "Клинок мудреца",
-      "url": "https://www.wowhead.com/forever/item=22383"
+      "url": "https://www.wowhead.com/forever/item=22383",
+      "highlight": "blue"
     },
     {
       "slot": "main",
@@ -679,7 +680,8 @@ const data={
         "spell_crit_pct": 1.0
       },
       "note_ru": "Осквернители · броня +30",
-      "url": "https://www.wowhead.com/forever/item=20214"
+      "url": "https://www.wowhead.com/forever/item=20214",
+      "highlight": "blue"
     },
     {
       "slot": "main",

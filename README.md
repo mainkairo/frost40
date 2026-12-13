@@ -35,6 +35,6 @@
 
 [Ониксия](https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview) · [Hyjal Summit](https://www.wowhead.com/forever/guide/raids/hyjal-summit/rewards-loot-item-levels) · [Barrow Deeps](https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels)
 
-### 1.3.0 · Инженерия и рейды
+### 1.3.1 · Инженерия и рейды
 
-[Приоритеты 10/20](https://mainkairo.github.io/frost40/#raids) · Whiteout Staff и Frostwolf Advisor’s Cloak выделены синим. Золотым отмечена инженерия. С инженерными сапогами остаётся 5/6. В выгрузке выбора поле set_pieces показывает число надетых вещей сета. Готовые сборки по-прежнему используют 6/6.
+[Приоритеты 10/20](https://mainkairo.github.io/frost40/#raids) · Whiteout Staff, Frostwolf Advisor’s Cloak, Sageblade и Mindfang выделены синим. Золотым отмечена инженерия. С инженерными сапогами остаётся 5/6. В выгрузке выбора поле set_pieces показывает число надетых вещей сета. Готовые сборки по-прежнему используют 6/6.
