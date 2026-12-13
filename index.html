@@ -4,8 +4,10 @@
 @media screen and (max-width:650px){main{padding:14px}header,.panel{padding:15px}.grid,.fields{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:4px;padding:12px}.row small{display:inline;margin-left:6px}.cards{gap:6px}.cards div{padding:8px}.cards b{font-size:21px}table{min-width:510px}h2{font-size:23px}}
 @page{size:A4;margin:13mm}
 @media print{body{background:white;color:#10243e;font-size:10pt;line-height:1.28}main{padding:0}section{break-before:page;margin:0}section:first-child{break-before:auto}header,.grid article,.row.best{background:#e8f4fa}header{padding:14px}h1{font-size:27pt}h2{font-size:19pt}h3{font-size:12pt;margin:13px 0 5px}a,b,strong,em,h3,small,.tag,th,.row small{color:#075772}p,.muted,.row .muted{color:#273f54}.row .muted{font-size:9pt}.row{padding:6px 3px;border-color:#cddce3;break-inside:avoid}.row small{font-size:8pt}td,th{padding:6px 4px;border-color:#cddce3}nav,.panel,.screen{display:none}.print{display:block}.bar{height:3px}.scroll{overflow:visible}*{print-color-adjust:exact}a{text-decoration:none}}
+ .row.ony,select.ony,option.ony{background:#291b43;border-left:3px solid #bf88ff;color:#e3c8ff}.row.ony a,.violet{color:#d6aaff}.row.ony small,.row.ony .muted{color:#c8b7df}option{color:#edf6ff;background:#10233d}
+@media print{.row.ony{background:#f4ebff;color:#502480}.row.ony a,.row.ony small,.row.ony .muted,.violet{color:#632f93!important}}
 </style>
-<main><section><header><span class="tag">WOW FOREVER　/　ОРДА　/　60 УР.　·　12.12.2026</span><h1>Фростмаг первой линии</h1><p>17/0/34　 ·　40 × 40　 ·　10–15 магов в рейде</p><b>Две сборки на общей базе Premier Magus 6/6 с поясом и наручами R8</b></header>
+<main><section><header><span class="tag">WOW FOREVER　/　ОРДА　/　60 УР.　·　13.12.2026</span><h1>Фростмаг первой линии</h1><p>17/0/34　 ·　40 × 40　 ·　10–15 магов в рейде</p><b>Две сборки на общей базе Premier Magus 6/6 с поясом и наручами R8</b></header>
 <nav><a href="Frost40.pdf">Открыть PDF</a><a href="Frost40.json" download>Скачать JSON</a><a href="#calc">Подбор</a><a href="#core">Сет и плащи</a><a href="#j">Бижутерия</a><a href="#w">Оружие</a><button onclick="print()">Печать справочника</button></nav>
 <div class="grid"><article><small>01　/　ПОСОХ</small><h3>Ректор для первого захода</h3><p>+450 HP и 90 SP до чар. Пока не выпал, бери Whiteout Staff за почтение AV. Для крита есть Ironbark Staff за превознесение AB.</p></article><article><small>02　/　МЕЧ ИЛИ КИНЖАЛ</small><h3>Sageblade + Faintly Glowing Orb</h3><p>+405 HP и 1% меткости. Для смешанного АоЕ смени сферу на Therazane’s Touch. Из кинжалов под крит бери Mindfang.</p></article></div>
 <h3>Общая база для сравнения</h3>
@@ -14,11 +16,11 @@
 <p><b>В таблице показан вклад всей экипировки.</b> HP = выносливость × 15 сверх первых 20. Крит заклинаний и меткость указаны в процентных пунктах только с вещей. SP — бонус школы, прямой пересчёт в урон заклинания невозможен без его коэффициента.</p>
 <p>Учтены бонусы сета и чары на оружии. Базовые статы, вклад интеллекта в крит, таланты, бафы, другие чары, щиты и проки исключены. Для Reed взято 15 SP вне болот. Доступность рецептов и предметов на конкретном мире проверяйте у продавца или в игре.</p>
 <h3>Если собираете рейд с нуля</h3><p>1. Клан Северного Волка (AV) на уважении даёт плащ и шею, на почтении — Whiteout Staff. У Всадников Песни Войны (WSG) на уважении бери Advisor’s Ring 58-го уровня. У Осквернителей (AB) на превознесении выбирай Ironbark Staff или Mindfang.</p><p>2. В Шоло у Гандлинга ищи Ректора, Маурисио, Witchblade и жезл. Для UBRS организуй призыв Вальтхалака за кольцом и посохом.</p><p>3. Если меткости уже хватает с талантами, замени кольцо Вальтхалака на Advisor’s Ring. Против мороза держи плащ AV. Цена BoE зависит от аукциона.</p>
-<div class="panel" id="calc"><h2>Подбор комплекта</h2><p>Изменения влияют только на карточки ниже. Таблица выше всегда показывает общую базу.</p>
+<div class="panel" id="calc"><h2>Подбор комплекта</h2><p><b>Premier Magus 6/6 закреплён.</b> <span class="violet">Фиолетовым в конце списков отмечена Ониксия.</span> За голову можно взять одну награду. Таблица выше всегда показывает общую базу.</p>
 <button id="two">01　Посох</button> <button id="one">02　Меч или кинжал</button>
 <div id="tot" class="cards"></div><p id="other"></p><div class="fields" id="fields"></div><br>
-<label><input type="checkbox" checked id="en"> Чары оружия и оффхенда</label><label><input type="checkbox" id="wet"> Болотистая местность для Reed</label><br><button id="reset">Вернуть базу</button> <button id="save">Скачать выбор JSON</button><p id="notice"></p></div></section>
-<section id="core"><span class="tag">01　/　ОБЩАЯ БАЗА</span><h2>Сет и плащи</h2><p>Выделены предметы общей базы. Ссылка открывает карточку Forever. В строках приведены статы без чар. Числа рядом со слотами сета означают честь и марки.</p>
+<label><input type="checkbox" checked id="en"> Чары оружия и оффхенда</label><label><input type="checkbox" id="wet"> Болотистая местность для Reed</label><br><button id="reset">Вернуть базу</button> <button id="save">Скачать выбор JSON</button><p role="status" id="notice"></p></div></section>
+<section id="core"><span class="tag">01　/　ОБЩАЯ БАЗА</span><h2>Сет и плащи</h2><p>Бирюзовым выделена база, фиолетовым — Ониксия. Ссылка открывает карточку Forever. В строках приведены статы без чар. Числа рядом со слотами сета означают честь и марки.</p>
 <div id="armor"></div><p><b>2 вещи</b> +23 SP　·　<b>4 вещи</b> КД Blink −2 сек.　·　<b>6 вещей</b> +20 выносливости. Наручи и пояс вне бонуса. Все восемь синих вещей стоят 59 200 чести и 95 марок. С двумя печатями R8 — 61 900 чести.</p>
 <p>AV — Альтерак, 15 марок. AB — Арати, 35. WSG — Ущелье Песни Войны, 35. DI — Острова Чёрного Копья, 10. Дальше доступны сапоги R9, перчатки R10, плечи и штаны R12, голова и грудь R13. Здесь рассчитана база до R8 включительно.</p><div id="backs"></div>
 <p>Chromatic даёт крит и сопротивления огню и тьме. Переход на Frostwolf Advisor’s Cloak даёт +15 HP, +14 SP и +5 сопротивления льду ценой этих бонусов.</p></section>
@@ -29,8 +31,8 @@
 <p>Источники по предметам доступны по их названиям. Дополнительно <span id="sources"></span>. Срез справочников, без проверки на игровом сервере. Подбор для рейда до R14, без обязательных больших PvE-рейдов.</p></section></main>
 <script>
 const data={
-  "version": "1.1.0",
-  "as_of": "2026-12-12",
+  "version": "1.2.0",
+  "as_of": "2026-12-13",
   "game": "WoW Forever",
   "faction": "Horde",
   "level": 60,
@@ -835,6 +837,395 @@ const data={
       },
       "note_ru": "Долгосрочная цель",
       "url": "https://www.wowhead.com/forever/item=272685"
+    },
+    {
+      "slot": "trinket",
+      "id": 278208,
+      "name": "Seed of Eternity",
+      "obtain_ru": "Хиджал · Bandalar, Summit Guardian",
+      "stats": {
+        "stamina": 10
+      },
+      "note_ru": "Получаемое лечение до +252 на 20 с, КД 6 мин",
+      "url": "https://www.wowhead.com/forever/item=278208"
+    },
+    {
+      "slot": "back",
+      "id": 278215,
+      "name": "Drape of the Black Thorn",
+      "obtain_ru": "Хиджал · Bandalar, Summit Guardian",
+      "stats": {
+        "stamina": 18,
+        "spell_crit_pct": 1
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278215"
+    },
+    {
+      "slot": "wand",
+      "id": 278226,
+      "name": "Wand of Forgotten Wails",
+      "obtain_ru": "Хиджал · Old Gloomlurker",
+      "stats": {
+        "stamina": 5,
+        "intellect": 7,
+        "universal_sp": 13
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278226"
+    },
+    {
+      "slot": "ring",
+      "id": 278426,
+      "name": "Gloomrunner's Ring",
+      "obtain_ru": "Хиджал · Old Gloomlurker",
+      "stats": {
+        "stamina": 13,
+        "hit_pct": 1.5
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278426"
+    },
+    {
+      "slot": "staff",
+      "id": 278229,
+      "name": "Soulrip Staff",
+      "obtain_ru": "Хиджал · Kathris",
+      "stats": {
+        "stamina": 21,
+        "intellect": 15,
+        "universal_sp": 94,
+        "spirit": 31
+      },
+      "note_ru": "Прок тьмы и сжигание маны вне расчёта",
+      "url": "https://www.wowhead.com/forever/item=278229"
+    },
+    {
+      "slot": "neck",
+      "id": 278453,
+      "name": "Whisperchain Amulet",
+      "obtain_ru": "Хиджал · Kathris",
+      "stats": {
+        "stamina": 10,
+        "universal_sp": 7,
+        "spell_crit_pct": 1,
+        "shadow_res": 13
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278453"
+    },
+    {
+      "slot": "back",
+      "id": 278270,
+      "name": "Decayer's Drape",
+      "obtain_ru": "Хиджал · Ancient of Decay",
+      "stats": {
+        "stamina": 8,
+        "hit_pct": 1,
+        "penetration": 7
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278270"
+    },
+    {
+      "slot": "neck",
+      "id": 278546,
+      "name": "Shockseed Amulet",
+      "obtain_ru": "Хиджал · Sylvestris Dusksong",
+      "stats": {
+        "stamina": 13,
+        "intellect": 10,
+        "spell_crit_pct": 1,
+        "penetration": 3
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278546"
+    },
+    {
+      "slot": "main",
+      "id": 278221,
+      "name": "Eventide Blade",
+      "obtain_ru": "Хиджал · Anara Chillwind",
+      "stats": {
+        "stamina": 10,
+        "universal_sp": 94,
+        "spell_crit_pct": 1
+      },
+      "note_ru": "+12 против нежити вне расчёта",
+      "url": "https://www.wowhead.com/forever/item=278221"
+    },
+    {
+      "slot": "wand",
+      "id": 278305,
+      "name": "Wand of Pale Light",
+      "obtain_ru": "Хиджал · Anara Chillwind",
+      "stats": {
+        "stamina": 10,
+        "universal_sp": 7
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278305"
+    },
+    {
+      "slot": "trinket",
+      "id": 278304,
+      "name": "Prism of Duality",
+      "obtain_ru": "Хиджал · Anara Chillwind",
+      "stats": {
+        "hit_pct": 1.2
+      },
+      "note_ru": "Прок природы или тайной магии вне расчёта",
+      "url": "https://www.wowhead.com/forever/item=278304"
+    },
+    {
+      "slot": "off",
+      "id": 278405,
+      "name": "Despair's End",
+      "obtain_ru": "Хиджал · Nythus the Dreambound",
+      "stats": {
+        "stamina": 14,
+        "intellect": 13,
+        "universal_sp": 11
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278405"
+    },
+    {
+      "slot": "ring",
+      "id": 280213,
+      "name": "Darkened Apotheosis Signet",
+      "obtain_ru": "Хиджал · The Wild King",
+      "stats": {
+        "stamina": 9,
+        "intellect": 8,
+        "universal_sp": 12
+      },
+      "note_ru": "−5% к шансу попадания страха по вам",
+      "url": "https://www.wowhead.com/forever/item=280213"
+    },
+    {
+      "slot": "back",
+      "id": 18204,
+      "name": "Eskhandar's Pelt",
+      "obtain_ru": "Barrow Deeps · Chillhowl",
+      "stats": {
+        "stamina": 15,
+        "spell_crit_pct": 1,
+        "hit_pct": 1
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=18204"
+    },
+    {
+      "slot": "ring",
+      "id": 279512,
+      "name": "Ring of Feral Hunger",
+      "obtain_ru": "Barrow Deeps · рядовые противники",
+      "stats": {
+        "stamina": 12,
+        "intellect": 10,
+        "universal_sp": 13
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=279512"
+    },
+    {
+      "slot": "neck",
+      "id": 278933,
+      "name": "Riptide Pendant",
+      "obtain_ru": "Barrow Deeps · Well of Sorrow",
+      "stats": {
+        "stamina": 10,
+        "spell_crit_pct": 1,
+        "frost_res": 10
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=278933"
+    },
+    {
+      "slot": "wand",
+      "id": 22408,
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "obtain_ru": "Стратхольм · Барон Ривендер",
+      "stats": {
+        "stamina": 5,
+        "universal_sp": 11
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=22408"
+    },
+    {
+      "slot": "trinket",
+      "id": 272438,
+      "name": "Weakness Analyzer",
+      "obtain_ru": "Pix Xizzix",
+      "stats": {
+        "universal_sp": 18
+      },
+      "note_ru": "+5% крита до 20 с или прямого крита, КД 6 мин",
+      "url": "https://www.wowhead.com/forever/item=272438"
+    },
+    {
+      "slot": "trinket",
+      "id": 249469,
+      "name": "Frozen Heart of the Mountain",
+      "obtain_ru": "Наложение чар",
+      "stats": {
+        "fire_res": 7,
+        "nature_res": 7,
+        "frost_res": 7,
+        "shadow_res": 7,
+        "hit_pct": 0.9
+      },
+      "note_ru": "Активный бонус льда и тьмы вне расчёта",
+      "url": "https://www.wowhead.com/forever/item=249469"
+    },
+    {
+      "slot": "ring",
+      "id": 18403,
+      "name": "Dragonslayer's Signet",
+      "obtain_ru": "Голова Ониксии · 1 из 3",
+      "stats": {
+        "stamina": 11,
+        "intellect": 11,
+        "universal_sp": 7,
+        "spell_crit_pct": 1,
+        "fire_res": 6
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=18403",
+      "onyxia": "quest",
+      "quest_url": "https://www.wowhead.com/forever/quest=7491"
+    },
+    {
+      "slot": "neck",
+      "id": 18404,
+      "name": "Onyxia Tooth Pendant",
+      "obtain_ru": "Голова Ониксии · 1 из 3",
+      "stats": {
+        "stamina": 8,
+        "spell_crit_pct": 1,
+        "fire_res": 10,
+        "hit_pct": 1
+      },
+      "note_ru": "",
+      "url": "https://www.wowhead.com/forever/item=18404",
+      "onyxia": "quest",
+      "quest_url": "https://www.wowhead.com/forever/quest=7491"
+    },
+    {
+      "slot": "trinket",
+      "id": 18406,
+      "name": "Onyxia Blood Talisman",
+      "obtain_ru": "Голова Ониксии · 1 из 3",
+      "stats": {
+        "fire_res": 25
+      },
+      "note_ru": "12 HP за 5 с, +8 защиты",
+      "url": "https://www.wowhead.com/forever/item=18406",
+      "onyxia": "quest",
+      "quest_url": "https://www.wowhead.com/forever/quest=7491"
+    },
+    {
+      "slot": "back",
+      "id": 278550,
+      "name": "Regent's Veil",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "stamina": 20
+      },
+      "note_ru": "15 HP за 5 с, +4 защиты",
+      "url": "https://www.wowhead.com/forever/item=278550",
+      "onyxia": "drop"
+    },
+    {
+      "slot": "ring",
+      "id": 18813,
+      "name": "Ring of Binding",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "fire_res": 8,
+        "frost_res": 8,
+        "nature_res": 8,
+        "arcane_res": 8,
+        "shadow_res": 8
+      },
+      "note_ru": "50 брони, +4 защиты",
+      "url": "https://www.wowhead.com/forever/item=18813",
+      "onyxia": "drop"
+    },
+    {
+      "slot": "neck",
+      "id": 18205,
+      "name": "Eskhandar's Collar",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "stamina": 14,
+        "spell_crit_pct": 1
+      },
+      "note_ru": "+1% уклонения",
+      "url": "https://www.wowhead.com/forever/item=18205",
+      "onyxia": "drop"
+    },
+    {
+      "slot": "trinket",
+      "id": 17064,
+      "name": "Shard of the Scale",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "mp5": 10
+      },
+      "note_ru": "Ситуативно для долгих боёв",
+      "url": "https://www.wowhead.com/forever/item=17064",
+      "onyxia": "drop"
+    },
+    {
+      "slot": "staff",
+      "id": 228166,
+      "name": "Key to the Kingdom",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "stamina": 27,
+        "intellect": 20,
+        "universal_sp": 94,
+        "penetration": 5,
+        "spirit": 17
+      },
+      "note_ru": "Открывает замок, КД 2 дня",
+      "url": "https://www.wowhead.com/forever/item=228166/key-to-the-kingdom",
+      "onyxia": "drop"
+    },
+    {
+      "slot": "back",
+      "id": 17078,
+      "name": "Sapphiron Drape",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "stamina": 9,
+        "intellect": 11,
+        "universal_sp": 16,
+        "spell_crit_pct": 0.5,
+        "arcane_res": 6,
+        "frost_res": 6
+      },
+      "note_ru": "50 брони",
+      "url": "https://www.wowhead.com/forever/item=17078/sapphiron-drape",
+      "onyxia": "drop"
+    },
+    {
+      "slot": "off",
+      "id": 17067,
+      "name": "Ancient Cornerstone Grimoire",
+      "obtain_ru": "Ониксия",
+      "stats": {
+        "stamina": 8,
+        "intellect": 14,
+        "universal_sp": 20,
+        "spirit": 7
+      },
+      "note_ru": "Призыв скелета на 1 мин, КД 15 мин",
+      "url": "https://www.wowhead.com/forever/item=17067/ancient-cornerstone-grimoire",
+      "onyxia": "drop"
     }
   ],
   "set_ids": [
@@ -1240,18 +1631,19 @@ const data={
         13937
       ],
       "totals_with_common_ids": {
-        "stamina": 268,
         "universal_sp": 332,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 268,
         "intellect": 90,
-        "spell_crit_pct": 3.0,
-        "spirit": 28.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "spirit": 28,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 4020,
-        "frost_sp": 348.0,
+        "frost_sp": 348,
         "arcane_sp": 332
       }
     },
@@ -1260,18 +1652,19 @@ const data={
         20220
       ],
       "totals_with_common_ids": {
-        "stamina": 256,
         "universal_sp": 330,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 256,
         "intellect": 105,
-        "spell_crit_pct": 5.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3840,
-        "frost_sp": 346.0,
+        "frost_sp": 346,
         "arcane_sp": 330
       }
     },
@@ -1280,18 +1673,19 @@ const data={
         19101
       ],
       "totals_with_common_ids": {
-        "stamina": 263,
         "universal_sp": 316,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 263,
         "intellect": 115,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3945,
-        "frost_sp": 332.0,
+        "frost_sp": 332,
         "arcane_sp": 316
       }
     },
@@ -1300,20 +1694,21 @@ const data={
         944
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 242,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 116,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 22.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 116.0,
-        "penetration": 8.0,
-        "frost_res": 10.0,
+        "spell_crit_pct": 3,
+        "frost_only": 116,
+        "penetration": 8,
+        "fire_res": 22,
+        "frost_res": 10,
+        "spirit": 8,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
         "hp_from_gear": 3570,
-        "frost_sp": 358.0,
+        "frost_sp": 358,
         "arcane_sp": 242
       }
     },
@@ -1322,18 +1717,19 @@ const data={
         22335
       ],
       "totals_with_common_ids": {
-        "stamina": 259,
         "universal_sp": 314,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 259,
         "intellect": 111,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3885,
-        "frost_sp": 330.0,
+        "frost_sp": 330,
         "arcane_sp": 314
       }
     },
@@ -1342,18 +1738,19 @@ const data={
         18534
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 314,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 110,
-        "spell_crit_pct": 4.0,
-        "spirit": 19.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 19,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 330.0,
+        "frost_sp": 330,
         "arcane_sp": 314
       }
     },
@@ -1362,19 +1759,20 @@ const data={
         812
       ],
       "totals_with_common_ids": {
-        "stamina": 253,
         "universal_sp": 292,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 253,
         "intellect": 119,
-        "spell_crit_pct": 3.0,
-        "spirit": 17.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "nature_res": 15.0,
+        "spell_crit_pct": 3,
+        "spirit": 17,
+        "nature_res": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3795,
-        "frost_sp": 308.0,
+        "frost_sp": 308,
         "arcane_sp": 292
       }
     },
@@ -1383,19 +1781,63 @@ const data={
         272603
       ],
       "totals_with_common_ids": {
-        "stamina": 274,
         "universal_sp": 336,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 274,
         "intellect": 110,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 5.0,
+        "spell_crit_pct": 3,
+        "penetration": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 4110,
-        "frost_sp": 352.0,
+        "frost_sp": 352,
+        "arcane_sp": 336
+      }
+    },
+    {
+      "weapon_ids": [
+        278229
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 336,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 259,
+        "intellect": 105,
+        "spell_crit_pct": 3,
+        "spirit": 39,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3885,
+        "frost_sp": 352,
+        "arcane_sp": 336
+      }
+    },
+    {
+      "weapon_ids": [
+        228166
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 336,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 265,
+        "intellect": 110,
+        "spell_crit_pct": 3,
+        "penetration": 5,
+        "spirit": 25,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3975,
+        "frost_sp": 352,
         "arcane_sp": 336
       }
     },
@@ -1405,18 +1847,19 @@ const data={
         279912
       ],
       "totals_with_common_ids": {
-        "stamina": 265,
         "universal_sp": 312,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 265,
         "intellect": 105,
-        "spell_crit_pct": 3.0,
-        "spirit": 16.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 16,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3975,
-        "frost_sp": 328.0,
+        "frost_sp": 328,
         "arcane_sp": 312
       }
     },
@@ -1426,18 +1869,19 @@ const data={
         19315
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 330,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 105,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 346.0,
+        "frost_sp": 346,
         "arcane_sp": 330
       }
     },
@@ -1447,18 +1891,19 @@ const data={
         19310
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 113,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 47.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "frost_only": 47,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
         "hp_from_gear": 3780,
-        "frost_sp": 348.0,
+        "frost_sp": 348,
         "arcane_sp": 301
       }
     },
@@ -1468,19 +1913,20 @@ const data={
         19312
       ],
       "totals_with_common_ids": {
-        "stamina": 263,
         "universal_sp": 313,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 263,
         "intellect": 105,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "mp5": 5.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "mp5": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3945,
-        "frost_sp": 329.0,
+        "frost_sp": 329,
         "arcane_sp": 313
       }
     },
@@ -1490,18 +1936,19 @@ const data={
         11904
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 322,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 105,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 338.0,
+        "frost_sp": 338,
         "arcane_sp": 322
       }
     },
@@ -1511,19 +1958,20 @@ const data={
         18695
       ],
       "totals_with_common_ids": {
-        "stamina": 258,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 258,
         "intellect": 121,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 2.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "penetration": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3870,
-        "frost_sp": 317.0,
+        "frost_sp": 317,
         "arcane_sp": 301
       }
     },
@@ -1533,21 +1981,22 @@ const data={
         19308
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 105,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "arcane_only": 31.0,
-        "mp5": 3.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "arcane_only": 31,
+        "mp5": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 317.0,
-        "arcane_sp": 332.0
+        "frost_sp": 317,
+        "arcane_sp": 332
       }
     },
     {
@@ -1556,18 +2005,19 @@ const data={
         13524
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 105,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 22.0,
-        "shadow_res": 22.0,
-        "hit_pct": 3.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 3,
+        "fire_res": 22,
+        "shadow_res": 22,
+        "spirit": 8,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 317.0,
+        "frost_sp": 317,
         "arcane_sp": 301
       }
     },
@@ -1577,19 +2027,64 @@ const data={
         272685
       ],
       "totals_with_common_ids": {
-        "stamina": 267,
         "universal_sp": 319,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 267,
         "intellect": 119,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 4005,
-        "frost_sp": 335.0,
+        "frost_sp": 335,
         "arcane_sp": 319
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        278405
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 312,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 266,
+        "intellect": 118,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3990,
+        "frost_sp": 328,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "weapon_ids": [
+        22383,
+        17067
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 321,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 260,
+        "intellect": 119,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "spirit": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3900,
+        "frost_sp": 337,
+        "arcane_sp": 321
       }
     },
     {
@@ -1598,18 +2093,19 @@ const data={
         279912
       ],
       "totals_with_common_ids": {
-        "stamina": 259,
         "universal_sp": 306,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 259,
         "intellect": 99,
-        "spell_crit_pct": 4.0,
-        "spirit": 16.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 16,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3885,
-        "frost_sp": 322.0,
+        "frost_sp": 322,
         "arcane_sp": 306
       }
     },
@@ -1619,18 +2115,19 @@ const data={
         19315
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 324,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 99,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 340.0,
+        "frost_sp": 340,
         "arcane_sp": 324
       }
     },
@@ -1640,18 +2137,19 @@ const data={
         19310
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 295,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 107,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 47.0,
+        "spell_crit_pct": 4,
+        "frost_only": 47,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
         "hp_from_gear": 3690,
-        "frost_sp": 342.0,
+        "frost_sp": 342,
         "arcane_sp": 295
       }
     },
@@ -1661,19 +2159,20 @@ const data={
         19312
       ],
       "totals_with_common_ids": {
-        "stamina": 257,
         "universal_sp": 307,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 257,
         "intellect": 99,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "mp5": 5.0,
+        "spell_crit_pct": 4,
+        "mp5": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3855,
-        "frost_sp": 323.0,
+        "frost_sp": 323,
         "arcane_sp": 307
       }
     },
@@ -1683,18 +2182,19 @@ const data={
         11904
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 316,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 99,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 332.0,
+        "frost_sp": 332,
         "arcane_sp": 316
       }
     },
@@ -1704,19 +2204,20 @@ const data={
         18695
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 295,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 115,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 2.0,
+        "spell_crit_pct": 4,
+        "penetration": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 311.0,
+        "frost_sp": 311,
         "arcane_sp": 295
       }
     },
@@ -1726,21 +2227,22 @@ const data={
         19308
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 295,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 99,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "arcane_only": 31.0,
-        "mp5": 3.0,
+        "spell_crit_pct": 4,
+        "arcane_only": 31,
+        "mp5": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 311.0,
-        "arcane_sp": 326.0
+        "frost_sp": 311,
+        "arcane_sp": 326
       }
     },
     {
@@ -1749,18 +2251,19 @@ const data={
         13524
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 295,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 99,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 22.0,
-        "shadow_res": 22.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "hit_pct": 2,
+        "fire_res": 22,
+        "shadow_res": 22,
+        "spirit": 8,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 311.0,
+        "frost_sp": 311,
         "arcane_sp": 295
       }
     },
@@ -1770,19 +2273,64 @@ const data={
         272685
       ],
       "totals_with_common_ids": {
-        "stamina": 261,
         "universal_sp": 313,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 261,
         "intellect": 113,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3915,
-        "frost_sp": 329.0,
+        "frost_sp": 329,
         "arcane_sp": 313
+      }
+    },
+    {
+      "weapon_ids": [
+        20214,
+        278405
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 306,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 260,
+        "intellect": 112,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3900,
+        "frost_sp": 322,
+        "arcane_sp": 306
+      }
+    },
+    {
+      "weapon_ids": [
+        20214,
+        17067
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 315,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 254,
+        "intellect": 113,
+        "spell_crit_pct": 4,
+        "spirit": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3810,
+        "frost_sp": 331,
+        "arcane_sp": 315
       }
     },
     {
@@ -1791,19 +2339,20 @@ const data={
         279912
       ],
       "totals_with_common_ids": {
-        "stamina": 251,
         "universal_sp": 290,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 251,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 16.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "spirit": 16,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3765,
-        "frost_sp": 306.0,
+        "frost_sp": 306,
         "arcane_sp": 290
       }
     },
@@ -1813,19 +2362,20 @@ const data={
         19315
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 308,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 324.0,
+        "frost_sp": 324,
         "arcane_sp": 308
       }
     },
@@ -1835,19 +2385,20 @@ const data={
         19310
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 279,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 115,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 47.0,
-        "penetration": 4.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "frost_only": 47,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
         "hp_from_gear": 3570,
-        "frost_sp": 326.0,
+        "frost_sp": 326,
         "arcane_sp": 279
       }
     },
@@ -1857,20 +2408,21 @@ const data={
         19312
       ],
       "totals_with_common_ids": {
-        "stamina": 249,
         "universal_sp": 291,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 249,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
-        "mp5": 5.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "mp5": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3735,
-        "frost_sp": 307.0,
+        "frost_sp": 307,
         "arcane_sp": 291
       }
     },
@@ -1880,19 +2432,20 @@ const data={
         11904
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 300,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 316.0,
+        "frost_sp": 316,
         "arcane_sp": 300
       }
     },
@@ -1902,19 +2455,20 @@ const data={
         18695
       ],
       "totals_with_common_ids": {
-        "stamina": 244,
         "universal_sp": 279,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 244,
         "intellect": 123,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 6.0,
+        "spell_crit_pct": 3,
+        "penetration": 6,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3660,
-        "frost_sp": 295.0,
+        "frost_sp": 295,
         "arcane_sp": 279
       }
     },
@@ -1924,22 +2478,23 @@ const data={
         19308
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 279,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
-        "arcane_only": 31.0,
-        "mp5": 3.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "arcane_only": 31,
+        "mp5": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 295.0,
-        "arcane_sp": 310.0
+        "frost_sp": 295,
+        "arcane_sp": 310
       }
     },
     {
@@ -1948,19 +2503,20 @@ const data={
         13524
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 279,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 22.0,
-        "shadow_res": 22.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "hit_pct": 2,
+        "fire_res": 22,
+        "shadow_res": 22,
+        "spirit": 8,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 295.0,
+        "frost_sp": 295,
         "arcane_sp": 279
       }
     },
@@ -1970,20 +2526,67 @@ const data={
         272685
       ],
       "totals_with_common_ids": {
-        "stamina": 253,
         "universal_sp": 297,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 253,
         "intellect": 121,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 4.0,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3795,
-        "frost_sp": 313.0,
+        "frost_sp": 313,
         "arcane_sp": 297
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        278405
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 290,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
+        "intellect": 120,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3780,
+        "frost_sp": 306,
+        "arcane_sp": 290
+      }
+    },
+    {
+      "weapon_ids": [
+        13964,
+        17067
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 299,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
+        "intellect": 121,
+        "spell_crit_pct": 3,
+        "penetration": 4,
+        "spirit": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3690,
+        "frost_sp": 315,
+        "arcane_sp": 299
       }
     },
     {
@@ -1992,18 +2595,19 @@ const data={
         279912
       ],
       "totals_with_common_ids": {
-        "stamina": 251,
         "universal_sp": 280,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 251,
         "intellect": 99,
-        "spell_crit_pct": 3.0,
-        "spirit": 16.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "spirit": 16,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3765,
-        "frost_sp": 296.0,
+        "frost_sp": 296,
         "arcane_sp": 280
       }
     },
@@ -2013,18 +2617,19 @@ const data={
         19315
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 298,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 99,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 314.0,
+        "frost_sp": 314,
         "arcane_sp": 298
       }
     },
@@ -2034,18 +2639,19 @@ const data={
         19310
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 269,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 107,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 47.0,
+        "spell_crit_pct": 3,
+        "frost_only": 47,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
         "hp_from_gear": 3570,
-        "frost_sp": 316.0,
+        "frost_sp": 316,
         "arcane_sp": 269
       }
     },
@@ -2055,19 +2661,20 @@ const data={
         19312
       ],
       "totals_with_common_ids": {
-        "stamina": 249,
         "universal_sp": 281,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 249,
         "intellect": 99,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "mp5": 5.0,
+        "spell_crit_pct": 3,
+        "mp5": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3735,
-        "frost_sp": 297.0,
+        "frost_sp": 297,
         "arcane_sp": 281
       }
     },
@@ -2077,18 +2684,19 @@ const data={
         11904
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 290,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 99,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 306.0,
+        "frost_sp": 306,
         "arcane_sp": 290
       }
     },
@@ -2098,19 +2706,20 @@ const data={
         18695
       ],
       "totals_with_common_ids": {
-        "stamina": 244,
         "universal_sp": 269,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 244,
         "intellect": 115,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 2.0,
+        "spell_crit_pct": 3,
+        "penetration": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3660,
-        "frost_sp": 285.0,
+        "frost_sp": 285,
         "arcane_sp": 269
       }
     },
@@ -2120,21 +2729,22 @@ const data={
         19308
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 269,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 99,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "arcane_only": 31.0,
-        "mp5": 3.0,
+        "spell_crit_pct": 3,
+        "arcane_only": 31,
+        "mp5": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 285.0,
-        "arcane_sp": 300.0
+        "frost_sp": 285,
+        "arcane_sp": 300
       }
     },
     {
@@ -2143,18 +2753,19 @@ const data={
         13524
       ],
       "totals_with_common_ids": {
-        "stamina": 238,
         "universal_sp": 269,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 238,
         "intellect": 99,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 22.0,
-        "shadow_res": 22.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "hit_pct": 2,
+        "fire_res": 22,
+        "shadow_res": 22,
+        "spirit": 8,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3570,
-        "frost_sp": 285.0,
+        "frost_sp": 285,
         "arcane_sp": 269
       }
     },
@@ -2164,19 +2775,64 @@ const data={
         272685
       ],
       "totals_with_common_ids": {
-        "stamina": 253,
         "universal_sp": 287,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 253,
         "intellect": 113,
-        "spell_crit_pct": 3.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3795,
-        "frost_sp": 303.0,
+        "frost_sp": 303,
         "arcane_sp": 287
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        278405
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 280,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
+        "intellect": 112,
+        "spell_crit_pct": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3780,
+        "frost_sp": 296,
+        "arcane_sp": 280
+      }
+    },
+    {
+      "weapon_ids": [
+        17780,
+        17067
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 289,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
+        "intellect": 113,
+        "spell_crit_pct": 3,
+        "spirit": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3690,
+        "frost_sp": 305,
+        "arcane_sp": 289
       }
     },
     {
@@ -2185,18 +2841,19 @@ const data={
         279912
       ],
       "totals_with_common_ids": {
-        "stamina": 259,
         "universal_sp": 312,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 259,
         "intellect": 106,
-        "spell_crit_pct": 4.0,
-        "spirit": 16.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 16,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3885,
-        "frost_sp": 328.0,
+        "frost_sp": 328,
         "arcane_sp": 312
       }
     },
@@ -2206,18 +2863,19 @@ const data={
         19315
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 330,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 106,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 346.0,
+        "frost_sp": 346,
         "arcane_sp": 330
       }
     },
@@ -2227,18 +2885,19 @@ const data={
         19310
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 114,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 47.0,
+        "spell_crit_pct": 4,
+        "frost_only": 47,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
         "hp_from_gear": 3690,
-        "frost_sp": 348.0,
+        "frost_sp": 348,
         "arcane_sp": 301
       }
     },
@@ -2248,19 +2907,20 @@ const data={
         19312
       ],
       "totals_with_common_ids": {
-        "stamina": 257,
         "universal_sp": 313,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 257,
         "intellect": 106,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "mp5": 5.0,
+        "spell_crit_pct": 4,
+        "mp5": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3855,
-        "frost_sp": 329.0,
+        "frost_sp": 329,
         "arcane_sp": 313
       }
     },
@@ -2270,18 +2930,19 @@ const data={
         11904
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 322,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 106,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 338.0,
+        "frost_sp": 338,
         "arcane_sp": 322
       }
     },
@@ -2291,19 +2952,20 @@ const data={
         18695
       ],
       "totals_with_common_ids": {
-        "stamina": 252,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 252,
         "intellect": 122,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "penetration": 2.0,
+        "spell_crit_pct": 4,
+        "penetration": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3780,
-        "frost_sp": 317.0,
+        "frost_sp": 317,
         "arcane_sp": 301
       }
     },
@@ -2313,21 +2975,22 @@ const data={
         19308
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 106,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
-        "arcane_only": 31.0,
-        "mp5": 3.0,
+        "spell_crit_pct": 4,
+        "arcane_only": 31,
+        "mp5": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 317.0,
-        "arcane_sp": 332.0
+        "frost_sp": 317,
+        "arcane_sp": 332
       }
     },
     {
@@ -2336,18 +2999,19 @@ const data={
         13524
       ],
       "totals_with_common_ids": {
-        "stamina": 246,
         "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 246,
         "intellect": 106,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 22.0,
-        "shadow_res": 22.0,
-        "hit_pct": 2.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "hit_pct": 2,
+        "fire_res": 22,
+        "shadow_res": 22,
+        "spirit": 8,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3690,
-        "frost_sp": 317.0,
+        "frost_sp": 317,
         "arcane_sp": 301
       }
     },
@@ -2357,19 +3021,310 @@ const data={
         272685
       ],
       "totals_with_common_ids": {
-        "stamina": 261,
         "universal_sp": 319,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 261,
         "intellect": 120,
-        "spell_crit_pct": 4.0,
-        "spirit": 8.0,
-        "fire_res": 12.0,
-        "shadow_res": 12.0,
-        "hit_pct": 1.0,
-        "arcane_res": 7.0,
-        "frost_only": 16.0,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
         "hp_from_gear": 3915,
-        "frost_sp": 335.0,
+        "frost_sp": 335,
         "arcane_sp": 319
+      }
+    },
+    {
+      "weapon_ids": [
+        272683,
+        278405
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 312,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 260,
+        "intellect": 119,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3900,
+        "frost_sp": 328,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "weapon_ids": [
+        272683,
+        17067
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 321,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 254,
+        "intellect": 120,
+        "spell_crit_pct": 4,
+        "spirit": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3810,
+        "frost_sp": 337,
+        "arcane_sp": 321
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        279912
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 312,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 261,
+        "intellect": 99,
+        "spell_crit_pct": 4,
+        "spirit": 16,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3915,
+        "frost_sp": 328,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        19315
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 330,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 248,
+        "intellect": 99,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3720,
+        "frost_sp": 346,
+        "arcane_sp": 330
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        19310
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 248,
+        "intellect": 107,
+        "spell_crit_pct": 4,
+        "frost_only": 47,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "hp_from_gear": 3720,
+        "frost_sp": 348,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        19312
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 313,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 259,
+        "intellect": 99,
+        "spell_crit_pct": 4,
+        "mp5": 5,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3885,
+        "frost_sp": 329,
+        "arcane_sp": 313
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        11904
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 322,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 248,
+        "intellect": 99,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3720,
+        "frost_sp": 338,
+        "arcane_sp": 322
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        18695
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 254,
+        "intellect": 115,
+        "spell_crit_pct": 4,
+        "penetration": 2,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3810,
+        "frost_sp": 317,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        19308
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 248,
+        "intellect": 99,
+        "spell_crit_pct": 4,
+        "arcane_only": 31,
+        "mp5": 3,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3720,
+        "frost_sp": 317,
+        "arcane_sp": 332
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        13524
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 301,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 248,
+        "intellect": 99,
+        "spell_crit_pct": 4,
+        "hit_pct": 2,
+        "fire_res": 22,
+        "shadow_res": 22,
+        "spirit": 8,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3720,
+        "frost_sp": 317,
+        "arcane_sp": 301
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        272685
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 319,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 263,
+        "intellect": 113,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3945,
+        "frost_sp": 335,
+        "arcane_sp": 319
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        278405
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 312,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 262,
+        "intellect": 112,
+        "spell_crit_pct": 4,
+        "spirit": 8,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3930,
+        "frost_sp": 328,
+        "arcane_sp": 312
+      }
+    },
+    {
+      "weapon_ids": [
+        278221,
+        17067
+      ],
+      "totals_with_common_ids": {
+        "universal_sp": 321,
+        "blink_cooldown_delta_sec": -2,
+        "stamina": 256,
+        "intellect": 113,
+        "spell_crit_pct": 4,
+        "spirit": 15,
+        "fire_res": 12,
+        "shadow_res": 12,
+        "hit_pct": 1,
+        "arcane_res": 7,
+        "frost_only": 16,
+        "hp_from_gear": 3840,
+        "frost_sp": 337,
+        "arcane_sp": 321
       }
     }
   ],
@@ -2391,12 +3346,17 @@ const data={
         "off"
       ]
     ],
-    "set_bonus_included": true
+    "set_bonus_included": true,
+    "exclusive_quest_7491": [
+      18403,
+      18404,
+      18406
+    ]
   }
 };
 const $=id=>document.getElementById(id),items=data.items,by=id=>items.find(x=>x.id==id),base=data.common_ids,all=s=>items.filter(x=>x.slot==s),labels={stamina:'выносл.',intellect:'инт.',universal_sp:'SP',spell_crit_pct:'% крит',hit_pct:'% метк.',penetration:'Pen',spirit:'духа',mp5:'MP5',fire_res:'рез. огня',shadow_res:'рез. тьмы',arcane_res:'рез. тайной',nature_res:'рез. природы',frost_res:'рез. льда',frost_only:'SP льда',arcane_only:'SP тайной'};
 function stats(o){return Object.entries(o).filter(([k,v])=>v&&labels[k]).map(([k,v])=>v+' '+labels[k]).join(' · ')||'Активный эффект'}
-function list(target,title,arr){$(target).innerHTML+='<h3>'+title+'</h3>'+arr.map(x=>'<div class="row '+(base.includes(x.id)?'best':'')+'"><div><a target="_blank" rel="noopener" href="'+x.url+'">'+x.name+'</a><small>#'+x.id+'</small></div><div>'+stats(x.stats)+'</div><div>'+(x.quest_url?'<a target="_blank" rel="noopener" href="'+x.quest_url+'">'+x.obtain_ru+'</a>':x.obtain_ru)+'<div class="muted">'+x.note_ru+'</div></div></div>').join('')}
+function list(target,title,arr){$(target).innerHTML+='<h3>'+title+'</h3>'+arr.map(x=>'<div class="row '+(x.onyxia?'ony':base.includes(x.id)?'best':'')+'"><div><a target="_blank" rel="noopener" href="'+x.url+'">'+x.name+'</a><small>#'+x.id+'</small></div><div>'+stats(x.stats)+'</div><div>'+(x.quest_url?'<a target="_blank" rel="noopener" href="'+x.quest_url+'">'+x.obtain_ru+'</a>':x.obtain_ru)+'<div class="muted">'+x.note_ru+'</div></div></div>').join('')}
 list('armor','Premier Magus　/　6 слотов + наручи и пояс',items.slice(0,10));list('backs','Плащ',all('back'))
 for(let [s,t] of Object.entries({neck:'Шея',ring:'Кольца · два разных',trinket:'Аксессуары · два разных',wand:'Жезл',staff:'01　Посохи',main:'02　Правая рука',off:'02　Левая рука'}))list(['main','staff','off'].includes(s)?'weapons':'jewels',t,all(s))
 $('sources').innerHTML=data.sources.map((v,i)=>'<a href="'+v+'">'+['стоимость сета','здоровье','AV','WSG','AB'][i]+'</a>').join(', ')
@@ -2406,13 +3366,14 @@ const slots={staff:'Посох',main:'Правая рука',off:'Левая р�
 function init(){pick={staff:13937,main:22383,off:279912,neck:19426,back:18509,ring1:22433,ring2:22339,trinket1:18850,trinket2:12930,wand:19108,wrist:272503,waist:272502};$('en').checked=true;$('wet').checked=false;draw(2)}
 function draw(m){mode=m;$('two').className=m==2?'on':'';$('one').className=m==1?'on':''
 let keys=Object.keys(slots).filter(k=>m==2?!['main','off'].includes(k):k!='staff')
-$('fields').innerHTML=keys.map(k=>'<label>'+slots[k]+'<select id="'+k+'">'+all(k.replace(/[12]/g,'')).map(x=>'<option value="'+x.id+'" '+(pick[k]==x.id?'selected':'')+'>'+x.name+'</option>').join('')+'</select></label>').join('')
-for(let k of keys)$(k).onchange=e=>{let v=+e.target.value,peer=k.slice(0,-1)+(k.endsWith('1')?'2':'1');if(pick[peer]==v){pick[peer]=pick[k];$(peer).value=pick[k]}pick[k]=v;update()}
+$('fields').innerHTML=keys.map(k=>'<label>'+slots[k]+'<select id="'+k+'">'+all(k.replace(/[12]/g,'')).map(x=>'<option class="'+(x.onyxia?"ony":"")+'" value="'+x.id+'" '+(pick[k]==x.id?'selected':'')+'>'+(x.onyxia?(x.onyxia=='quest'?'🟣 Голова · ':'🟣 '):'')+x.name+'</option>').join('')+'</select></label>').join('')
+for(let k of keys)$(k).onchange=e=>{let v=+e.target.value,peer=k.slice(0,-1)+(k.endsWith('1')?'2':'1');if(by(v).onyxia==='quest'&&Object.keys(pick).some(j=>j!==k&&j!==peer&&by(pick[j]).onyxia==='quest')){$(k).value=pick[k];$('notice').textContent='Уже выбрана награда за голову Ониксии. Сначала замени её.';return}if(pick[peer]==v){pick[peer]=pick[k];$(peer).value=pick[k]}pick[k]=v;update()}
 update()}
-function update(){let ids=[...data.set_ids,...Object.keys(slots).filter(k=>$(k)).map(k=>pick[k])],t={};function add(o){for(let [k,v] of Object.entries(o))if(k!='id')t[k]=(t[k]||0)+v}
+function update(){for(let k in pick)if($(k))$(k).className=by(pick[k]).onyxia?'ony':''
+let ids=[...data.set_ids,...Object.keys(slots).filter(k=>$(k)).map(k=>pick[k])],t={};function add(o){for(let [k,v] of Object.entries(o))if(k!='id')t[k]=(t[k]||0)+v}
 Object.values(data.set_bonuses).forEach(add)
 for(let id of ids){let x=by(id);add(x.stats);if($('en').checked)add(data.enchant_by_slot[x.slot]||{});if(id==12930&&$('wet').checked)add({universal_sp:15})}
-t.hp_from_gear=t.stamina*15;t.frost_sp=t.universal_sp+(t.frost_only||0);t.arcane_sp=t.universal_sp+(t.arcane_only||0)
+for(let k of ['hit_pct','spell_crit_pct'])t[k]=Math.round((t[k]||0)*100)/100;t.hp_from_gear=t.stamina*15;t.frost_sp=t.universal_sp+(t.frost_only||0);t.arcane_sp=t.universal_sp+(t.arcane_only||0)
 exported={game:data.game,faction:data.faction,version:data.version,as_of:data.as_of,ids,enchanted:$('en').checked,wetland:$('wet').checked,totals:t,scope_ru:data.scope_ru}
 $('tot').innerHTML=Object.entries({'HP с вещей':'+'+t.hp_from_gear,'Лёд SP':t.frost_sp,'АЕ SP':t.arcane_sp,'Крит':t.spell_crit_pct+'%','Меткость':(t.hit_pct||0).toFixed(1)+'%','Интеллект':t.intellect}).map(([k,v])=>'<div><span>'+k+'</span><b>'+v+'</b></div>').join('')
 $('other').textContent=stats(Object.fromEntries(Object.entries(t).filter(([k])=>!['spell_crit_pct','hit_pct','intellect','frost_only','arcane_only'].includes(k))))
