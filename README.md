@@ -29,8 +29,12 @@
 
 ### 1.2.0 · Рейдовые варианты
 
-Premier Magus 6/6 закреплён. Базовые сборки и варианты наручей и пояса сохранены. Фиолетовым отмечены вещи с Ониксии и отдельно награды [за её голову](https://www.wowhead.com/forever/quest=7491). Из трёх наград можно выбрать одну.
+По умолчанию выбран Premier Magus 6/6. Базовые сборки и варианты наручей и пояса сохранены. Фиолетовым отмечены Ректор, посох Стихий, вещи с Ониксии и отдельно награды [за её голову](https://www.wowhead.com/forever/quest=7491). В справочник включены кольцо и шея. Выбрать можно одну награду.
 
 Подборка для сравнения выносливости, силы заклинаний и сопротивлений. Активные эффекты и проки в постоянные статы не входят. Список не исчерпывает все варианты экипировки.
 
 [Ониксия](https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview) · [Hyjal Summit](https://www.wowhead.com/forever/guide/raids/hyjal-summit/rewards-loot-item-levels) · [Barrow Deeps](https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels)
+
+### 1.3.0 · Инженерия и рейды
+
+[Приоритеты 10/20](https://mainkairo.github.io/frost40/#raids) · Whiteout Staff и Frostwolf Advisor’s Cloak выделены синим. Золотым отмечена инженерия. С инженерными сапогами остаётся 5/6. В выгрузке выбора поле set_pieces показывает число надетых вещей сета. Готовые сборки по-прежнему используют 6/6.

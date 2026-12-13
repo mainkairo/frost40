@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "as_of": "2026-12-13",
   "game": "WoW Forever",
   "faction": "Horde",
@@ -237,7 +237,8 @@
         "frost_res": 5.0
       },
       "note_ru": "Стабильный урон и защита от льда",
-      "url": "https://www.wowhead.com/forever/item=19085"
+      "url": "https://www.wowhead.com/forever/item=19085",
+      "highlight": "blue"
     },
     {
       "slot": "back",
@@ -505,7 +506,8 @@
         "spirit": 20.0
       },
       "note_ru": "Ректор · активный баф группы в расчёт не входит",
-      "url": "https://www.wowhead.com/forever/item=13937"
+      "url": "https://www.wowhead.com/forever/item=13937",
+      "highlight": "violet"
     },
     {
       "slot": "staff",
@@ -532,7 +534,8 @@
         "universal_sp": 74
       },
       "note_ru": "Клан Северного Волка",
-      "url": "https://www.wowhead.com/forever/item=19101"
+      "url": "https://www.wowhead.com/forever/item=19101",
+      "highlight": "blue"
     },
     {
       "slot": "staff",
@@ -549,7 +552,8 @@
         "frost_res": 10.0
       },
       "note_ru": "Также +100 к огню",
-      "url": "https://www.wowhead.com/forever/item=944"
+      "url": "https://www.wowhead.com/forever/item=944",
+      "highlight": "violet"
     },
     {
       "slot": "staff",
@@ -810,55 +814,59 @@
       "slot": "trinket",
       "id": 278208,
       "name": "Seed of Eternity",
-      "obtain_ru": "Хиджал · Bandalar, Summit Guardian",
+      "obtain_ru": "Хиджал 20 · Bandalar, Summit Guardian",
       "stats": {
         "stamina": 10
       },
       "note_ru": "Получаемое лечение до +252 на 20 с, КД 6 мин",
-      "url": "https://www.wowhead.com/forever/item=278208"
+      "url": "https://www.wowhead.com/forever/item=278208",
+      "raid_size": 20
     },
     {
       "slot": "back",
       "id": 278215,
       "name": "Drape of the Black Thorn",
-      "obtain_ru": "Хиджал · Bandalar, Summit Guardian",
+      "obtain_ru": "Хиджал 20 · Bandalar, Summit Guardian",
       "stats": {
         "stamina": 18,
         "spell_crit_pct": 1
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278215"
+      "url": "https://www.wowhead.com/forever/item=278215",
+      "raid_size": 20
     },
     {
       "slot": "wand",
       "id": 278226,
       "name": "Wand of Forgotten Wails",
-      "obtain_ru": "Хиджал · Old Gloomlurker",
+      "obtain_ru": "Хиджал 20 · Old Gloomlurker",
       "stats": {
         "stamina": 5,
         "intellect": 7,
         "universal_sp": 13
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278226"
+      "url": "https://www.wowhead.com/forever/item=278226",
+      "raid_size": 20
     },
     {
       "slot": "ring",
       "id": 278426,
       "name": "Gloomrunner's Ring",
-      "obtain_ru": "Хиджал · Old Gloomlurker",
+      "obtain_ru": "Хиджал 20 · Old Gloomlurker",
       "stats": {
         "stamina": 13,
         "hit_pct": 1.5
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278426"
+      "url": "https://www.wowhead.com/forever/item=278426",
+      "raid_size": 20
     },
     {
       "slot": "staff",
       "id": 278229,
       "name": "Soulrip Staff",
-      "obtain_ru": "Хиджал · Kathris",
+      "obtain_ru": "Хиджал 20 · Kathris",
       "stats": {
         "stamina": 21,
         "intellect": 15,
@@ -866,13 +874,14 @@
         "spirit": 31
       },
       "note_ru": "Прок тьмы и сжигание маны вне расчёта",
-      "url": "https://www.wowhead.com/forever/item=278229"
+      "url": "https://www.wowhead.com/forever/item=278229",
+      "raid_size": 20
     },
     {
       "slot": "neck",
       "id": 278453,
       "name": "Whisperchain Amulet",
-      "obtain_ru": "Хиджал · Kathris",
+      "obtain_ru": "Хиджал 20 · Kathris",
       "stats": {
         "stamina": 10,
         "universal_sp": 7,
@@ -880,26 +889,28 @@
         "shadow_res": 13
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278453"
+      "url": "https://www.wowhead.com/forever/item=278453",
+      "raid_size": 20
     },
     {
       "slot": "back",
       "id": 278270,
       "name": "Decayer's Drape",
-      "obtain_ru": "Хиджал · Ancient of Decay",
+      "obtain_ru": "Хиджал 20 · Ancient of Decay",
       "stats": {
         "stamina": 8,
         "hit_pct": 1,
         "penetration": 7
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278270"
+      "url": "https://www.wowhead.com/forever/item=278270",
+      "raid_size": 20
     },
     {
       "slot": "neck",
       "id": 278546,
       "name": "Shockseed Amulet",
-      "obtain_ru": "Хиджал · Sylvestris Dusksong",
+      "obtain_ru": "Хиджал 20 · Sylvestris Dusksong",
       "stats": {
         "stamina": 13,
         "intellect": 10,
@@ -907,108 +918,117 @@
         "penetration": 3
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278546"
+      "url": "https://www.wowhead.com/forever/item=278546",
+      "raid_size": 20
     },
     {
       "slot": "main",
       "id": 278221,
       "name": "Eventide Blade",
-      "obtain_ru": "Хиджал · Anara Chillwind",
+      "obtain_ru": "Хиджал 20 · Anara Chillwind",
       "stats": {
         "stamina": 10,
         "universal_sp": 94,
         "spell_crit_pct": 1
       },
       "note_ru": "+12 против нежити вне расчёта",
-      "url": "https://www.wowhead.com/forever/item=278221"
+      "url": "https://www.wowhead.com/forever/item=278221",
+      "raid_size": 20
     },
     {
       "slot": "wand",
       "id": 278305,
       "name": "Wand of Pale Light",
-      "obtain_ru": "Хиджал · Anara Chillwind",
+      "obtain_ru": "Хиджал 20 · Anara Chillwind",
       "stats": {
         "stamina": 10,
         "universal_sp": 7
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278305"
+      "url": "https://www.wowhead.com/forever/item=278305",
+      "raid_size": 20
     },
     {
       "slot": "trinket",
       "id": 278304,
       "name": "Prism of Duality",
-      "obtain_ru": "Хиджал · Anara Chillwind",
+      "obtain_ru": "Хиджал 20 · Anara Chillwind",
       "stats": {
         "hit_pct": 1.2
       },
       "note_ru": "Прок природы или тайной магии вне расчёта",
-      "url": "https://www.wowhead.com/forever/item=278304"
+      "url": "https://www.wowhead.com/forever/item=278304",
+      "raid_size": 20
     },
     {
       "slot": "off",
       "id": 278405,
       "name": "Despair's End",
-      "obtain_ru": "Хиджал · Nythus the Dreambound",
+      "obtain_ru": "Хиджал 20 · Nythus the Dreambound",
       "stats": {
         "stamina": 14,
         "intellect": 13,
         "universal_sp": 11
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278405"
+      "url": "https://www.wowhead.com/forever/item=278405",
+      "raid_size": 20
     },
     {
       "slot": "ring",
       "id": 280213,
       "name": "Darkened Apotheosis Signet",
-      "obtain_ru": "Хиджал · The Wild King",
+      "obtain_ru": "Хиджал 20 · The Wild King",
       "stats": {
         "stamina": 9,
         "intellect": 8,
         "universal_sp": 12
       },
       "note_ru": "−5% к шансу попадания страха по вам",
-      "url": "https://www.wowhead.com/forever/item=280213"
+      "url": "https://www.wowhead.com/forever/item=280213",
+      "raid_size": 20
     },
     {
       "slot": "back",
       "id": 18204,
       "name": "Eskhandar's Pelt",
-      "obtain_ru": "Barrow Deeps · Chillhowl",
+      "obtain_ru": "Barrow Deeps 10 · Chillhowl",
       "stats": {
         "stamina": 15,
         "spell_crit_pct": 1,
         "hit_pct": 1
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=18204"
+      "url": "https://www.wowhead.com/forever/item=18204",
+      "raid_size": 10
     },
     {
       "slot": "ring",
       "id": 279512,
       "name": "Ring of Feral Hunger",
-      "obtain_ru": "Barrow Deeps · рядовые противники",
+      "obtain_ru": "Barrow Deeps 10 · рядовые противники",
       "stats": {
         "stamina": 12,
         "intellect": 10,
         "universal_sp": 13
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=279512"
+      "url": "https://www.wowhead.com/forever/item=279512",
+      "raid_size": 10
     },
     {
       "slot": "neck",
       "id": 278933,
       "name": "Riptide Pendant",
-      "obtain_ru": "Barrow Deeps · Well of Sorrow",
+      "obtain_ru": "Barrow Deeps 10 · Well of Sorrow",
       "stats": {
         "stamina": 10,
         "spell_crit_pct": 1,
         "frost_res": 10
       },
       "note_ru": "",
-      "url": "https://www.wowhead.com/forever/item=278933"
+      "url": "https://www.wowhead.com/forever/item=278933",
+      "raid_size": 10
     },
     {
       "slot": "wand",
@@ -1049,6 +1069,125 @@
       "url": "https://www.wowhead.com/forever/item=249469"
     },
     {
+      "id": 278921,
+      "name": "Ring of Violet Diamonds",
+      "slot": "ring",
+      "stats": {
+        "universal_sp": 19
+      },
+      "obtain_ru": "Barrow Deeps 10 · Amethrax",
+      "note_ru": "Урон ценой выносливости",
+      "url": "https://www.wowhead.com/forever/item=278921",
+      "raid_size": 10
+    },
+    {
+      "id": 278939,
+      "name": "The Hanging Thread",
+      "slot": "trinket",
+      "stats": {
+        "shadow_res": 20
+      },
+      "obtain_ru": "Barrow Deeps 10 · Khalith the Dreadspinner",
+      "note_ru": "Защита от одного отбрасывания на 10 с, без прыжков. КД 3 мин",
+      "url": "https://www.wowhead.com/forever/item=278939",
+      "raid_size": 10
+    },
+    {
+      "id": 278311,
+      "name": "Ring of Last Light",
+      "slot": "ring",
+      "stats": {
+        "stamina": 10,
+        "spell_crit_pct": 1
+      },
+      "obtain_ru": "Хиджал 20 · Anara Chillwind",
+      "note_ru": "Запасное кольцо с критом",
+      "url": "https://www.wowhead.com/forever/item=278311",
+      "raid_size": 20
+    },
+    {
+      "id": 278269,
+      "name": "Basaltus' Seal",
+      "slot": "ring",
+      "stats": {
+        "stamina": 18
+      },
+      "obtain_ru": "Хиджал 20 · Vaelorian",
+      "note_ru": "Только для запаса HP. Ещё +6 защиты",
+      "url": "https://www.wowhead.com/forever/item=278269",
+      "raid_size": 20
+    },
+    {
+      "id": 278519,
+      "name": "Votive Ring",
+      "slot": "ring",
+      "stats": {
+        "stamina": 10,
+        "intellect": 10,
+        "spirit": 11,
+        "universal_sp": 11
+      },
+      "obtain_ru": "Хиджал 20 · Bandalar",
+      "note_ru": "Для запаса маны",
+      "url": "https://www.wowhead.com/forever/item=278519",
+      "raid_size": 20
+    },
+    {
+      "id": 10577,
+      "name": "Goblin Mortar",
+      "slot": "trinket",
+      "stats": {},
+      "obtain_ru": "Инж. 205 · гоблины",
+      "note_ru": "393–531 огнём, стан 3 с в радиусе 5 ярдов. 6 зарядов, КД 10 мин",
+      "url": "https://www.wowhead.com/forever/item=10577",
+      "highlight": "gold",
+      "engineering": true
+    },
+    {
+      "id": 10720,
+      "name": "Gnomish Net-o-Matic Projector",
+      "slot": "trinket",
+      "stats": {},
+      "obtain_ru": "Инж. 210 · гномы",
+      "note_ru": "Сеть на 10 с, возможен сбой. КД 10 мин",
+      "url": "https://www.wowhead.com/forever/item=10720",
+      "highlight": "gold",
+      "engineering": true
+    },
+    {
+      "id": 10645,
+      "name": "Gnomish Death Ray",
+      "slot": "trinket",
+      "stats": {},
+      "obtain_ru": "Инженерия · гномы",
+      "note_ru": "Тратит здоровье для удара по цели. КД 5 мин",
+      "url": "https://www.wowhead.com/forever/item=10645",
+      "highlight": "gold",
+      "engineering": true
+    },
+    {
+      "id": 10724,
+      "name": "Gnomish Rocket Boots",
+      "slot": "feet",
+      "stats": {},
+      "obtain_ru": "Инж. 225 · гномы",
+      "note_ru": "Ускорение на 20 с, возможен сбой. КД 30 мин",
+      "url": "https://www.wowhead.com/forever/item=10724",
+      "highlight": "gold",
+      "engineering": true
+    },
+    {
+      "id": 7189,
+      "name": "Goblin Rocket Boots",
+      "slot": "feet",
+      "stats": {},
+      "obtain_ru": "Инженерия · гоблины",
+      "note_ru": "Ускорение на 20 с, могут взорваться. КД 5 мин",
+      "url": "https://www.wowhead.com/forever/item=7189",
+      "highlight": "gold",
+      "engineering": true
+    },
+    {
       "slot": "ring",
       "id": 18403,
       "name": "Dragonslayer's Signet",
@@ -1078,19 +1217,6 @@
       },
       "note_ru": "",
       "url": "https://www.wowhead.com/forever/item=18404",
-      "onyxia": "quest",
-      "quest_url": "https://www.wowhead.com/forever/quest=7491"
-    },
-    {
-      "slot": "trinket",
-      "id": 18406,
-      "name": "Onyxia Blood Talisman",
-      "obtain_ru": "Голова Ониксии · 1 из 3",
-      "stats": {
-        "fire_res": 25
-      },
-      "note_ru": "12 HP за 5 с, +8 защиты",
-      "url": "https://www.wowhead.com/forever/item=18406",
       "onyxia": "quest",
       "quest_url": "https://www.wowhead.com/forever/quest=7491"
     },
@@ -1133,18 +1259,6 @@
       },
       "note_ru": "+1% уклонения",
       "url": "https://www.wowhead.com/forever/item=18205",
-      "onyxia": "drop"
-    },
-    {
-      "slot": "trinket",
-      "id": 17064,
-      "name": "Shard of the Scale",
-      "obtain_ru": "Ониксия",
-      "stats": {
-        "mp5": 10
-      },
-      "note_ru": "Ситуативно для долгих боёв",
-      "url": "https://www.wowhead.com/forever/item=17064",
       "onyxia": "drop"
     },
     {
@@ -3317,8 +3431,55 @@
     "set_bonus_included": true,
     "exclusive_quest_7491": [
       18403,
-      18404,
-      18406
+      18404
+    ],
+    "feet_options": [
+      272453,
+      10724,
+      7189
+    ],
+    "set_bonus_thresholds": [
+      2,
+      4,
+      6
+    ]
+  },
+  "raid_picks_ru": {
+    "10": [
+      {
+        "id": 18204,
+        "comparison": "Вместо Chromatic получаешь 75 HP и 1% меткости, теряешь резисты огня и тьмы."
+      },
+      {
+        "id": 279512,
+        "comparison": "Вместо Rune Band даёт 75 HP и 10 интеллекта при тех же 13 SP. Теряешь 1% меткости и 7 резиста тайной магии."
+      },
+      {
+        "id": 278921,
+        "comparison": "Ещё 6 SP вместо Rune Band ценой 105 HP, 1% меткости и 7 резиста тайной магии."
+      }
+    ],
+    "20": [
+      {
+        "id": 278215,
+        "comparison": "Вместо Chromatic даёт 120 HP при том же крите. Теряешь резисты огня и тьмы."
+      },
+      {
+        "id": 280213,
+        "comparison": "Против страха. Шанс попадания страха по тебе снижается на 5%. Есть 9 выносливости и 12 SP."
+      },
+      {
+        "id": 278226,
+        "comparison": "Вместо Wand of Biting Cold даёт 75 HP, 7 интеллекта и 13 SP тайной магии ценой 3 SP льда."
+      },
+      {
+        "id": 278221,
+        "comparison": "Вместо Sageblade меняешь 60 HP, 6 интеллекта и 1% меткости на 1% крита при тех же 94 SP."
+      },
+      {
+        "id": 278405,
+        "comparison": "Вместо Faintly Glowing Orb даёт 15 HP и 13 интеллекта ценой 8 духа при тех же 11 SP."
+      }
     ]
   }
 }
