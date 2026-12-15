@@ -29,6 +29,35 @@ tr.ony td:first-child{color:#d6aaff}tr.blue td:first-child{color:#80c3ff}
 #weapons .row .bis{display:table}
 @media(max-width:800px){.prep,.ranks{grid-template-columns:1fr}.ranks>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;padding:10px}.ranks b{margin:0;font-size:15px}}
 @media print{#brief{break-after:page}.prep>div,.ranks>div,#brief .routes,#brief article{background:white;color:#193857}.prep strong,.ranks b,#brief ul,.ranks>div{color:#075772}#brief{font-size:9pt}#brief article{padding:6px}}
+@media screen{
+ #brief{
+  background:radial-gradient(ellipse at 85% 0%,#422655 0%,transparent 45%),linear-gradient(145deg,#2c1c42,#21182f 72%);
+  border:1px solid #6f5089;border-top:3px solid #e4b770;border-radius:16px;
+  padding:clamp(14px,2.4vw,25px);margin:0 0 32px;scroll-margin-top:12px;
+  color:#fff9f1;overflow-wrap:anywhere
+ }
+ #brief h2{color:#ffe0a2;margin-bottom:16px}
+ #brief>h3{color:#ffda94;margin-top:24px}
+ #brief p,#brief ul,#brief .ranks>div{color:#e4dced}
+ #brief strong,#brief .ranks b{color:#ffda94}
+ #brief a{color:#e1c4ff;text-decoration-color:#b08ad6}
+ #brief a:hover,#brief a:focus-visible{color:#fff1c8;text-decoration-color:currentColor}
+ #brief a:focus-visible{outline:2px solid #ffd78b;outline-offset:3px}
+ #brief .prep>div,#brief .ranks>div,#brief article{
+  background:#39294d;border:1px solid #594169;min-width:0
+ }
+ #brief article{background:#302342}
+ #brief article:first-child{border-top:2px solid #74dcd3}
+ #brief article:last-child{border-top:2px solid #ec95c2}
+ #brief .routes{background:#392942;border-left-color:#e4b770}
+ #brief .prep p,#brief article p:last-child,#brief ul{margin-bottom:0}
+ #brief li::marker{color:#e4b770}
+ #brief ::selection{background:#ffdf9a;color:#261832}
+}
+@media screen and (max-width:650px){
+ #brief{margin-inline:-4px}
+ #brief .prep>div,#brief article,#brief .routes{padding:13px}
+}
 </style>
 <main><section><header><span class="tag">WOW FOREVER　/　ОРДА　/　60 УР.　·　15.12.2026</span><h1>Фростмаг первой линии</h1><p>17/0/34　 ·　40 × 40　 ·　10–15 магов в рейде</p><b>PvP-сет 6/6 · Посох или одноручка с книгой / сферой · Цель 4% меткости</b></header>
 <nav><a href="#brief">Памятка</a><a href="Frost40.pdf">Открыть PDF</a><a href="Frost40.json" download>Скачать JSON</a><a href="#calc">Подбор</a><a href="#raids">Рейды 10/20</a><a href="#core">Сет и плащи</a><a href="#j">Бижутерия</a><a href="#w">Оружие</a><button onclick="print()">Печать справочника</button></nav>
